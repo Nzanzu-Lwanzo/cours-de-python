@@ -105,6 +105,19 @@ body:has(.course-hero) .md-main__inner {
   -webkit-overflow-scrolling: touch;
 }
 
+.md-typeset pre > code {
+  display: block;
+  min-width: max-content;
+  padding: 1rem 1.25rem;
+  line-height: 1.65;
+}
+
+.md-typeset .highlight {
+  margin: 1.25rem 0;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
 .md-typeset img,
 .md-typeset svg,
 .md-typeset video {
@@ -542,6 +555,11 @@ body:has(.course-hero) .md-main__inner {
 
   .md-typeset h2 {
     font-size: 1.45rem;
+  }
+
+  .md-typeset pre > code {
+    padding: 0.9rem 1rem;
+    font-size: 0.78rem;
   }
 
   .course-hero {
