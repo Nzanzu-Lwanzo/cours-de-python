@@ -308,6 +308,10 @@ body:has(.course-hero) .md-sidebar {
   display: none;
 }
 
+body:has(.course-hero) .md-header label[for="__drawer"] {
+  display: none;
+}
+
 body:has(.course-hero) .md-content {
   max-width: none;
 }
