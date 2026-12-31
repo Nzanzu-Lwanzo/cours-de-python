@@ -3,7 +3,6 @@ hide:
   - navigation
   - toc
 ---
-
 <div class="course-hero">
   <div class="course-hero__copy">
     <span class="course-eyebrow">Cours progressif · débutante à créatrice</span>
@@ -35,9 +34,8 @@ hide:
 </div>
 
 <aside class="course-sister-note" aria-label="Petit mot d'encouragement">
-  <span aria-hidden="true">💙</span>
   <p>
-    À ma petite sœur : je te souhaite plein de belles découvertes en apprenant.
+    <strong>À ma petite sœur :</strong> je te souhaite plein de belles découvertes en apprenant.
     Avance à ton rythme, amuse-toi et n’aie pas peur des erreurs : tu peux
     devenir une programmeuse formidable !
   </p>
