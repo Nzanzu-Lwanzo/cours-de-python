@@ -1,10 +1,34 @@
 site_name: Python pour la Data Science et l'IA
 site_description: Cours Python débutant pour la Data Science, l'IA et FastAPI
+site_url: https://nzanzu-lwanzo.github.io/cours-de-python/
+repo_url: https://github.com/Nzanzu-Lwanzo/cours-de-python
+repo_name: cours-de-python
 docs_dir: course
+
+extra_css:
+  - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/extra.js
 
 theme:
   name: material
   language: fr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-sunny
+        name: Passer en mode clair
   features:
     - navigation.sections
     - navigation.top
