@@ -14,19 +14,22 @@ extra_javascript:
 theme:
   name: material
   language: fr
+  font:
+    text: Google Sans
+    code: Roboto Mono
   palette:
-    - scheme: default
-      primary: custom
-      accent: custom
-      toggle:
-        icon: material/weather-night
-        name: Passer en mode sombre
     - scheme: slate
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-sunny
         name: Passer en mode clair
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/weather-night
+        name: Passer en mode sombre
   features:
     - navigation.sections
     - navigation.footer

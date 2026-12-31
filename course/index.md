@@ -23,13 +23,10 @@ hide:
     </div>
   </div>
   <div class="course-hero__art" aria-label="Illustration du parcours Python">
-    <div class="course-orbit course-orbit--one">Python</div>
-    <div class="course-orbit course-orbit--two">Data</div>
-    <div class="course-orbit course-orbit--three">AI</div>
     <div class="course-code-card">
-      <span class="course-code-card__dot course-code-card__dot--pink"></span>
-      <span class="course-code-card__dot course-code-card__dot--yellow"></span>
-      <span class="course-code-card__dot course-code-card__dot--mint"></span>
+      <span class="course-code-card__dot course-code-card__dot--sky"></span>
+      <span class="course-code-card__dot course-code-card__dot--blue"></span>
+      <span class="course-code-card__dot course-code-card__dot--white"></span>
       <code>data = pd.read_csv("ideas.csv")</code>
       <code>model.fit(X_train, y_train)</code>
       <code>print("Ta prochaine étape ?")</code>
@@ -38,7 +35,7 @@ hide:
 </div>
 
 <aside class="course-sister-note" aria-label="Petit mot d'encouragement">
-  <span aria-hidden="true">💖</span>
+  <span aria-hidden="true">💙</span>
   <p>
     À ma petite sœur : je te souhaite plein de belles découvertes en apprenant.
     Avance à ton rythme, amuse-toi et n’aie pas peur des erreurs : tu peux
@@ -60,42 +57,42 @@ hide:
 </p>
 
 <div class="course-grid">
-  <a class="course-card course-card--lavender" href="09-boucles/">
+  <a class="course-card" href="09-boucles/">
     <span class="course-card__number">01</span>
     <span class="course-card__icon">⌘</span>
     <h3>Fondamentaux</h3>
     <p>Variables, types, conditions, boucles, fonctions et fichiers.</p>
     <span class="course-card__link">Explorer les bases →</span>
   </a>
-  <a class="course-card course-card--peach" href="27-numpy/">
+  <a class="course-card" href="27-numpy/">
     <span class="course-card__number">02</span>
     <span class="course-card__icon">▦</span>
     <h3>Calcul scientifique</h3>
     <p>Manipule rapidement les tableaux, vecteurs et matrices avec NumPy.</p>
     <span class="course-card__link">Découvrir NumPy →</span>
   </a>
-  <a class="course-card course-card--mint" href="32-pandas/">
+  <a class="course-card" href="32-pandas/">
     <span class="course-card__number">03</span>
     <span class="course-card__icon">▥</span>
     <h3>Données tabulaires</h3>
     <p>Nettoie, fusionne et résume des données avec Pandas.</p>
     <span class="course-card__link">Analyser avec Pandas →</span>
   </a>
-  <a class="course-card course-card--sky" href="39-statistiques/">
+  <a class="course-card" href="39-statistiques/">
     <span class="course-card__number">04</span>
     <span class="course-card__icon">∿</span>
     <h3>Comprendre les données</h3>
     <p>Visualise, mesure les tendances et interprète les résultats.</p>
     <span class="course-card__link">Voir les analyses →</span>
   </a>
-  <a class="course-card course-card--rose" href="41-machine-learning/">
+  <a class="course-card" href="41-machine-learning/">
     <span class="course-card__number">05</span>
     <span class="course-card__icon">✦</span>
     <h3>Machine Learning</h3>
     <p>Entraîne, mesure et améliore tes premiers modèles prédictifs.</p>
     <span class="course-card__link">Créer un modèle →</span>
   </a>
-  <a class="course-card course-card--butter" href="45-fastapi/">
+  <a class="course-card" href="45-fastapi/">
     <span class="course-card__number">06</span>
     <span class="course-card__icon">↗</span>
     <h3>Partager avec FastAPI</h3>
