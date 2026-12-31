@@ -1,99 +1,209 @@
-# Machine Learning avancé : prétraitement, pipelines et métriques
+# Machine Learning 2 : prétraitement, pipelines et validation croisée
 
-## Transformer les données
+## Transformer sans fuite
 
-Les modèles numériques nécessitent des types cohérents.
+Un modèle ne peut pas apprendre directement toutes les données brutes :
+
+- une chaîne doit être encodée ;
+- une valeur manquante doit être traitée ;
+- des unités différentes peuvent être normalisées ;
+- des catégories doivent devenir des nombres.
+
+Ces transformations doivent être ajustées uniquement sur les données d'entraînement.
+
+## Imputation
 
 ```python
 from sklearn.impute import SimpleImputer
-from sklearn.preprocessing import StandardScaler
-from sklearn.compose import ColumnTransformer
-from sklearn.pipeline import Pipeline
+
+imputer = SimpleImputer(strategy="median")
+X_imputed = imputer.fit_transform(X_train)
 ```
 
-## Pipeline complet
+`fit_transform` calcule la médiane sur `X_train`, puis remplace les NaN. Pour `X_test`, utiliser seulement `transform`.
 
 ```python
-numeric_features = ["size", "rooms"]
+X_test_imputed = imputer.transform(X_test)
+```
 
-numeric_pipeline = Pipeline([
+## Normalisation
+
+StandardScaler transforme une colonne pour avoir une moyenne proche de 0 et un écart-type proche de 1.
+
+```python
+from sklearn.preprocessing import StandardScaler
+
+scaler = StandardScaler()
+X_scaled = scaler.fit_transform(X_train)
+X_test_scaled = scaler.transform(X_test)
+```
+
+Ne pas faire `fit_transform(X_test)`, car le test ne doit pas ajuster les paramètres.
+
+## Encodage catégoriel
+
+```python
+from sklearn.preprocessing import OneHotEncoder
+
+encoder = OneHotEncoder(handle_unknown="ignore")
+regions = [["Nord"], ["Sud"], ["Est"]]
+
+encoded = encoder.fit_transform(regions)
+print(encoded.toarray())
+print(encoder.categories_)
+```
+
+One-hot crée une colonne indicatrice par catégorie. `handle_unknown="ignore"` évite une erreur si une nouvelle catégorie apparaît.
+
+## Pipeline
+
+Un pipeline compose les étapes dans leur ordre réel :
+
+```python
+from sklearn.pipeline import Pipeline
+from sklearn.linear_model import LinearRegression
+
+pipeline = Pipeline([
     ("imputer", SimpleImputer(strategy="median")),
-    ("scaler", StandardScaler())
+    ("scaler", StandardScaler()),
+    ("model", LinearRegression())
 ])
 
+pipeline.fit(X_train, y_train)
+predictions = pipeline.predict(X_test)
+```
+
+Chaque étape doit produire la sortie attendue par la suivante :
+
+1. imputation ;
+2. normalisation ;
+3. modèle.
+
+## ColumnTransformer
+
+Un jeu de données peut mélanger numérique et catégorie :
+
+```python
+from sklearn.compose import ColumnTransformer
+from sklearn.preprocessing import OneHotEncoder
+
+numeric_features = ["size", "rooms"]
+categorical_features = ["region"]
+
 preprocessor = ColumnTransformer([
-    ("numeric", numeric_pipeline, numeric_features)
+    ("numeric", Pipeline([
+        ("imputer", SimpleImputer(strategy="median")),
+        ("scaler", StandardScaler())
+    ]), numeric_features),
+    ("categorical", Pipeline([
+        ("imputer", SimpleImputer(strategy="most_frequent")),
+        ("encoder", OneHotEncoder(handle_unknown="ignore"))
+    ]), categorical_features)
+])
+
+complete_pipeline = Pipeline([
+    ("preprocessor", preprocessor),
+    ("model", LinearRegression())
 ])
 ```
 
-Le pipeline applique les transformations correctement aux données d'entraînement.
+`ColumnTransformer` applique les transformations uniquement aux colonnes nommées.
 
 ## Validation croisée
 
-La validation croisée utilise plusieurs découpages :
+La validation croisée divise les données d'entraînement en plusieurs partitions.
 
 ```python
 from sklearn.model_selection import cross_val_score
-from sklearn.linear_model import LinearRegression
 
 scores = cross_val_score(
-    LinearRegression(),
+    pipeline,
     X,
     y,
     cv=5,
     scoring="neg_mean_absolute_error"
 )
-```
 
-Convertir les scores négatifs en MAE positive :
-
-```python
 mae_scores = -scores
+print(mae_scores)
 print(mae_scores.mean())
+print(mae_scores.std())
 ```
 
-## Classification
+Avec `cv=5` :
 
-Pour une classification binaire :
+- chaque partition sert une fois de validation ;
+- les quatre autres servent d'entraînement ;
+- chaque observation reçoit une prédiction hors entraînement.
+
+L'absence de fuite exige que toutes les transformations soient dans le pipeline.
+
+## GridSearch
+
+GridSearch essaie plusieurs combinaisons d'hyperparamètres.
 
 ```python
-from sklearn.metrics import accuracy_score, precision_score, recall_score
+from sklearn.linear_model import Ridge
+
+ridge_pipeline = Pipeline([
+    ("scaler", StandardScaler()),
+    ("model", Ridge())
+])
+
+parameters = {
+    "model__alpha": [0.1, 1.0, 10.0]
+}
 ```
 
-- Accuracy : proportion totale correcte ;
-- Precision : proportion des prédictions positives réellement positives ;
-- Recall : proportion des cas positifs détectés.
-
-Dans une détection médicale ou frauduleuse, ces mesures peuvent avoir des priorités différentes.
-
-## Matrice de confusion
+Le préfixe `model__alpha` désigne le paramètre `alpha` de l'étape nommée `model`.
 
 ```python
-from sklearn.metrics import confusion_matrix
+from sklearn.model_selection import GridSearchCV
 
-matrix = confusion_matrix(y_test, predictions)
-print(matrix)
+search = GridSearchCV(
+    ridge_pipeline,
+    parameters,
+    cv=5,
+    scoring="neg_mean_absolute_error"
+)
+
+search.fit(X_train, y_train)
+print(search.best_params_)
+print(search.best_score_)
+print(search.best_estimator_)
 ```
-
-Elle distingue vrais positifs, vrais négatifs, faux positifs et faux négatifs.
 
 ## Surapprentissage
 
-Un modèle surapprend lorsque ses performances sur l'entraînement sont très bonnes mais ses performances sur le test sont faibles.
+Un modèle surapprend si :
 
-Solutions courantes :
+- erreur d'entraînement très faible ;
+- erreur de test nettement plus élevée ;
+- modèle très sensible aux petites variations.
 
-- plus de données ;
-- données représentatives ;
-- moins de complexité ;
+Solutions possibles :
+
+- davantage de données ;
+- données plus représentatives ;
 - régularisation ;
+- modèle moins complexe ;
 - validation croisée ;
-- arrêt précoce.
+- moins de features inutiles.
+
+## Sous-apprentissage
+
+Un modèle sous-apprend si l'erreur d'entraînement reste élevée. Cela peut venir :
+
+- d'une relation trop complexe pour un modèle linéaire ;
+- de features insuffisantes ;
+- de données mal préparées ;
+- d'un modèle mal paramétré.
 
 ## Exercices
 
-1. Construire un pipeline avec imputation puis normalisation.
-2. Utiliser une validation croisée à cinq partitions.
-3. Calculer une matrice de confusion sur une classification.
+1. Construire un pipeline avec imputation et normalisation.
+2. Tester plusieurs valeurs `alpha` avec GridSearch.
+3. Exécuter une validation croisée à cinq partitions.
+4. Vérifier que aucune transformation n'utilise directement les données de test.
 
-**Résultat attendu :** le pipeline possède les deux étapes demandées, cinq scores sont produits, puis la matrice contient quatre groupes de prédictions pour une classification binaire.
+**Résultat attendu :** chaque partition produit un score, le pipeline garde imputation, normalisation et modèle ensemble, GridSearch retourne une meilleure combinaison de paramètres, et les résultats sont exprimés sous forme de MAE positive.

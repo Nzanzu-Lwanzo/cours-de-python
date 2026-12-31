@@ -60,31 +60,51 @@ python -m pip install numpy pandas matplotlib scikit-learn fastapi "uvicorn[stan
 22. [Attributs, propriétés, héritage et classes abstraites](course/28-oop-avancee.md)
 23. [Dataclass, Enum, exceptions personnalisées et SOLID](course/29-oop-data.md)
 
-## 6. NumPy
+## 6. Qualité, automatisation et outils
 
-24. [Tableaux NumPy : création et types](course/08-numpy.md)
-25. [Indexation, slicing, masques et broadcasting](course/30-numpy-avance.md)
+24. [Expressions régulières](course/34-regex.md)
+25. [Tests unitaires avec pytest](course/35-tests.md)
+26. [Méthode de travail, environnement et projet](course/14-methode-projet.md)
 
-## 7. Pandas
+## 7. NumPy : calcul scientifique
 
-26. [Series, DataFrames et inspection](course/09-pandas.md)
-27. [Nettoyage, fusion, regroupement et agrégations](course/31-pandas-avance.md)
-28. [Séries temporelles et données catégorielles](course/32-pandas-donnees.md)
+27. [Premiers tableaux NumPy](course/08-numpy.md)
+28. [Types, formes et création de tableaux](course/37-numpy-types.md)
+29. [Indexation, slicing et masques](course/30-numpy-avance.md)
+30. [Agrégations, opérations et broadcasting](course/38-numpy-calcul.md)
+31. [Valeurs aléatoires, algèbre linéaire et vues](course/39-numpy-algebre.md)
 
-## 8. Analyse et machine learning
+## 8. Pandas : données tabulaires
 
-29. [Visualiser des données avec Matplotlib](course/10-visualisation.md)
-30. [Statistiques descriptives et probabilités](course/11-statistiques.md)
-31. [Régression, classification, séparation et validation](course/12-machine-learning.md)
-32. [Prétraitement, pipelines et métriques](course/33-machine-learning-avance.md)
+32. [Series, DataFrames et inspection](course/09-pandas.md)
+33. [Sélection, nettoyage et types](course/40-pandas-nettoyage.md)
+34. [Fusion, concaténation et remodelage](course/31-pandas-avance.md)
+35. [Groupby, agrégations et tableaux croisés](course/41-pandas-aggregation.md)
+36. [Séries temporelles, catégories et export](course/32-pandas-donnees.md)
 
-## 9. Qualité, automatisation et API
+## 9. Visualisation
 
-33. [Expressions régulières](course/34-regex.md)
-34. [Tests unitaires avec pytest](course/35-tests.md)
-35. [Créer une API FastAPI](course/13-fastapi.md)
-36. [Validation Pydantic, dépendances et authentification](course/36-fastapi-avance.md)
-37. [Méthode de travail et projet final](course/14-methode-projet.md)
+37. [Principes de visualisation et Matplotlib](course/10-visualisation.md)
+38. [Graphiques statistiques, styles et sous-graphiques](course/42-visualisation-avance.md)
+
+## 10. Statistiques
+
+39. [Statistiques descriptives détaillées](course/11-statistiques.md)
+40. [Probabilités, distributions et tests](course/43-statistiques-avance.md)
+
+## 11. Machine Learning
+
+41. [Premier modèle et séparation entraînement/test](course/12-machine-learning.md)
+42. [Prétraitement, validation croisée et pipelines](course/33-machine-learning-avance.md)
+43. [Régression, classification et métriques approfondies](course/44-machine-learning-modeles.md)
+44. [Projet Machine Learning complet](course/45-machine-learning-projet.md)
+
+## 12. FastAPI
+
+45. [Premier serveur et routage HTTP](course/13-fastapi.md)
+46. [Pydantic, paramètres et réponses](course/46-fastapi-pydantic.md)
+47. [Dépendances, bases de données et services](course/36-fastapi-avance.md)
+48. [Authentification, tests, déploiement et modèle de prédiction](course/47-fastapi-production.md)
 
 ## Résultat attendu
 

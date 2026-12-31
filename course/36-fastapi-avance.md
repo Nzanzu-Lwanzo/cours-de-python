@@ -1,81 +1,164 @@
-# FastAPI avancé : Pydantic, dépendances et sécurité minimale
+# FastAPI 3 : dépendances, bases de données et services
 
-## Modèles imbriqués
+## Pourquoi les dépendances
 
-```python
-from pydantic import BaseModel, Field
+Une dépendance fournit une valeur à plusieurs endpoints :
 
-class House(BaseModel):
-    size: float = Field(gt=0)
-    rooms: int = Field(ge=1)
+- configuration ;
+- session utilisateur ;
+- connexion base de données ;
+- modèle chargé ;
+- journalisation.
 
-class PredictionRequest(BaseModel):
-    house: House
-```
+Elle évite la duplication.
 
-FastAPI gère automatiquement les erreurs de structure.
-
-## Dépendances
-
-Une dépendance prépare une ressource commune :
+## Dépendance simple
 
 ```python
-from fastapi import Depends
+from fastapi import Depends, FastAPI
+
+app = FastAPI()
 
 def get_settings():
-    return {"model_name": "house_price_v1"}
+    return {
+        "model_name": "house_price_v1",
+        "environment": "development"
+    }
 
-@app.get("/model")
-def model_info(settings: dict = Depends(get_settings)):
+@app.get("/settings")
+def read_settings(settings: dict = Depends(get_settings)):
     return settings
 ```
 
-Les dépendances facilitent les tests, la base de données et l'injection de services.
+FastAPI appelle `get_settings()`, puis injecte sa valeur dans `settings`.
 
-## Statut HTTP
+## Dépendance avec cache
+
+Les dépendances sont mises en cache pour une même requête :
 
 ```python
-from fastapi import HTTPException, status
+def get_database():
+    return {"connected": True}
 
-@app.post("/predict", status_code=status.HTTP_201_CREATED)
-def predict(request: PredictionRequest):
-    if request.house.size > 10000:
-        raise HTTPException(
-            status_code=400,
-            detail="Taille trop élevée"
-        )
-    return {"prediction": request.house.size * 2}
+@app.get("/summary")
+def summary(database: dict = Depends(get_database)):
+    return database
 ```
 
-## Authentification minimale
+Si plusieurs paramètres utilisent la même dépendance, FastAPI l'appelle une seule fois selon le contexte de requête.
 
-Pour un exemple local :
+## Modèle global
 
 ```python
-from fastapi import Header, HTTPException
+import joblib
 
-API_TOKEN = "change-me"
+model = joblib.load("model.joblib")
 
-@app.get("/private")
-def private_data(x_api_token: str = Header(...)):
-    if x_api_token != API_TOKEN:
-        raise HTTPException(status_code=401, detail="Token invalide")
-    return {"data": "secret"}
+def get_model():
+    return model
+
+@app.post("/predict")
+def predict(
+    house: PredictionInput,
+    loaded_model=Depends(get_model)
+):
+    return {"prediction": loaded_model.predict([
+        [house.size, house.rooms]
+    ])[0]}
 ```
 
-Ne pas mettre de vrai secret dans le code. Utiliser une variable d'environnement ou un gestionnaire de secrets.
+Cette route dépend d'un modèle chargé une seule fois au démarrage.
 
-## Variables d'environnement
+## Base SQLite simple
 
 ```python
-import os
+import sqlite3
+from contextlib import contextmanager
 
-model_path = os.getenv("MODEL_PATH", "model.joblib")
+@contextmanager
+def database_connection():
+    connection = sqlite3.connect("app.db")
+    try:
+        yield connection
+    finally:
+        connection.close()
+```
+
+Créer une dépendance :
+
+```python
+def get_database():
+    with database_connection() as connection:
+        yield connection
+```
+
+Le code avant `yield` s'exécute avant l'endpoint. Le code après `yield` s'exécute après.
+
+## CRUD
+
+CRUD signifie :
+
+- Create : créer ;
+- Read : lire ;
+- Update : modifier ;
+- Delete : supprimer.
+
+Exemple GET :
+
+```python
+@app.get("/customers/{customer_id}")
+def read_customer(
+    customer_id: int,
+    database=Depends(get_database)
+):
+    row = database.execute(
+        "SELECT id, name FROM customers WHERE id = ?",
+        (customer_id,)
+    ).fetchone()
+
+    if row is None:
+        raise HTTPException(status_code=404)
+    return {"id": row[0], "name": row[1]}
+```
+
+Le point d'interrogation est un paramètre SQL. Il évite les injections SQL basiques.
+
+Ne jamais construire une requête avec une concaténation de l'entrée utilisateur.
+
+## SQLAlchemy
+
+SQLAlchemy est une bibliothèque ORM et SQL courante. Une application FastAPI peut l'utiliser avec une session dépendante.
+
+Structure générale :
+
+```python
+def get_db():
+    db = SessionLocal()
+    try:
+        yield db
+    finally:
+        db.close()
+```
+
+Chaque endpoint reçoit la session et la session est fermée après la requête.
+
+## Middleware
+
+Un middleware traite toutes les requêtes ou réponses.
+
+```python
+import time
+
+@app.middleware("http")
+async def add_duration_header(request, call_next):
+    started = time.perf_counter()
+    response = await call_next(request)
+    elapsed = time.perf_counter() - started
+    response.headers["X-Process-Time"] = str(elapsed)
+    return response
 ```
 
 ## CORS
-
-Le CORS contrôle l'accès depuis des navigateurs externes :
 
 ```python
 from fastapi.middleware.cors import CORSMiddleware
@@ -88,13 +171,29 @@ app.add_middleware(
 )
 ```
 
-En développement, ne pas ouvrir toutes les origines sans raison.
+Ne pas utiliser `allow_origins=["*"]` avec des informations sensibles sans une analyse de sécurité.
+
+## Sécurité minimale
+
+Extraire un token depuis un en-tête :
+
+```python
+from fastapi import Header, HTTPException
+
+def verify_token(x_api_token: str = Header(...)):
+    if x_api_token != "temporary-test-token":
+        raise HTTPException(status_code=401)
+    return x_api_token
+```
+
+Ne jamais conserver un vrai secret dans le fichier source. Utiliser une variable d'environnement ou un secret manager.
 
 ## Exercices
 
-1. Créer un modèle imbriqué contenant une maison.
-2. Ajouter une dépendance retournant le nom du modèle.
-3. Rejeter une taille supérieure à 10 000.
-4. Protéger un endpoint avec un token d'environnement.
+1. Créer une dépendance pour les paramètres du modèle.
+2. Charger un modèle une seule fois.
+3. Créer une connexion SQLite dépendante.
+4. Ajouter une route de lecture sécurisée.
+5. Ajouter un middleware mesurant le temps.
 
-**Résultat attendu :** les données invalides retournent 422, une taille excessive retourne 400, une dépendance ajoute les informations du modèle, et un mauvais token retourne 401.
+**Résultat attendu :** chaque endpoint utilise la dépendance appropriée, le modèle est chargé une fois, la connexion est fermée après chaque requête, un identifiant absent retourne 404, et chaque réponse contient un temps de traitement si le middleware est installé.
