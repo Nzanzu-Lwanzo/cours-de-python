@@ -1,0 +1,93 @@
+site_name: Python pour la Data Science et l'IA
+site_description: Cours Python débutant pour la Data Science, l'IA et FastAPI
+docs_dir: course
+
+theme:
+  name: material
+  language: fr
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - search.highlight
+    - search.share
+    - content.code.copy
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - tables
+
+plugins:
+  - search:
+      lang:
+        - fr
+        - en
+
+nav:
+  - Accueil: index.md
+  - 1. Démarrage:
+      - 00 - Installer Python: 00-demarrer.md
+      - 01 - Variables: 01-variables-types.md
+      - 02 - Types intégrés: 02-types-valeurs.md
+      - 03 - Syntaxe: 03-syntaxe-commentaires.md
+      - 04 - Entrée et sortie: 04-entree-sortie.md
+      - 05 - Opérateurs: 05-operateurs.md
+  - 2. Conditions:
+      - 06 - If, elif et else: 06-conditions.md
+      - 07 - Logique booléenne: 07-logique-booleenne.md
+      - 08 - Expressions ternaires: 08-expressions-ternaires.md
+  - 3. Boucles et collections:
+      - 09 - Boucles: 09-boucles.md
+      - 10 - Contrôle des boucles: 10-boucles-avancees.md
+      - 11 - Chaînes et collections: 11-chaines-collections.md
+      - 12 - Listes avancées: 12-listes-avancees.md
+      - 13 - Dictionnaires et ensembles: 13-dictionnaires-ensembles.md
+  - 4. Fonctions et fichiers:
+      - 14 - Fonctions: 14-fonctions-modules.md
+      - 15 - Arguments avancés: 15-fonctions-avancees.md
+      - 16 - Lambda et décorateurs: 16-fonctions-outils.md
+      - 17 - Modules et portée: 17-modules-portee.md
+      - 18 - Exceptions: 18-exceptions.md
+      - 19 - Fichiers et chemins: 19-fichiers-erreurs.md
+  - 5. Programmation orientée objet:
+      - 20 - Classes et objets: 20-programmation-objet.md
+      - 21 - Héritage et propriétés: 21-oop-avancee.md
+      - 22 - Dataclass et SOLID: 22-oop-data.md
+  - 6. Qualité et outils:
+      - 23 - Expressions régulières: 23-regex.md
+      - 24 - Tests avec pytest: 24-tests.md
+      - 25 - Glossaire bilingue: 25-glossaire-bilingue.md
+      - 26 - Méthode de projet: 26-methode-projet.md
+  - 7. NumPy:
+      - 27 - Premiers tableaux: 27-numpy.md
+      - 28 - Types et formes: 28-numpy-types.md
+      - 29 - Indexation: 29-numpy-indexation.md
+      - 30 - Calcul et agrégation: 30-numpy-calcul.md
+      - 31 - Algèbre linéaire: 31-numpy-algebre.md
+  - 8. Pandas:
+      - 32 - Series et DataFrames: 32-pandas.md
+      - 33 - Nettoyage: 33-pandas-nettoyage.md
+      - 34 - Fusion et remodelage: 34-pandas-fusions.md
+      - 35 - Groupby et agrégation: 35-pandas-aggregation.md
+      - 36 - Séries temporelles: 36-pandas-donnees.md
+  - 9. Visualisation:
+      - 37 - Matplotlib: 37-visualisation.md
+      - 38 - Visualisation avancée: 38-visualisation-avance.md
+  - 10. Statistiques:
+      - 39 - Statistiques descriptives: 39-statistiques.md
+      - 40 - Probabilités et tests: 40-statistiques-avancees.md
+  - 11. Machine Learning:
+      - 41 - Premier modèle: 41-machine-learning.md
+      - 42 - Pipelines: 42-machine-learning-avance.md
+      - 43 - Modèles et métriques: 43-machine-learning-modeles.md
+      - 44 - Projet complet: 44-machine-learning-projet.md
+  - 12. FastAPI:
+      - 45 - Premier serveur: 45-fastapi.md
+      - 46 - Pydantic: 46-fastapi-pydantic.md
+      - 47 - Dépendances: 47-fastapi-dependances.md
+      - 48 - Production: 48-fastapi-production.md

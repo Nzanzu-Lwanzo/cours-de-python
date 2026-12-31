@@ -140,3 +140,23 @@ python -m pip install numpy pandas matplotlib scikit-learn fastapi "uvicorn[stan
 ## Résultat attendu
 
 À la fin du parcours, l'apprenant peut lire et écrire du Python, manipuler des collections, nettoyer des données, construire des graphiques, entraîner un modèle simple, créer des tests et exposer une prédiction par une API.
+
+## Documentation MkDocs
+
+Installer les dépendances de documentation :
+
+```bash
+python -m pip install -r requirements-docs.txt
+```
+
+Prévisualiser le site :
+
+```bash
+python -m mkdocs serve
+```
+
+Générer le site statique :
+
+```bash
+python -m mkdocs build --strict
+```
