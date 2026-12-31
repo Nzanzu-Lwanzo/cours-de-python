@@ -11,7 +11,7 @@ Une **variable** ressemble à une étiquette collée sur une boîte. L'étiquett
 Prenons l'idée sous forme humaine :
 
 ```text
-customer_count -> 125
+customer_count = 125
 ```
 
 `customer_count` est le nom. `125` est la valeur. L'affectation `=` relie ces deux éléments.

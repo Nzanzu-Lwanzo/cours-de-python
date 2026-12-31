@@ -5,7 +5,6 @@ hide:
 ---
 <div class="course-hero">
   <div class="course-hero__copy">
-    <span class="course-eyebrow">Cours progressif · débutante à créatrice</span>
     <h1>Apprendre Python pour la <span>Data Science</span> et l’IA</h1>
     <p>
       Construis tes bases, comprends chaque concept en anglais et en français,
@@ -36,7 +35,7 @@ hide:
 <aside class="course-sister-note" aria-label="Petit mot d'encouragement">
   <p>
     <strong>À ma petite sœur :</strong> je te souhaite plein de belles découvertes en apprenant.
-    Avance à ton rythme, amuse-toi et n’aie pas peur des erreurs : tu peux
+    Avance à ton rythme, amuse-toi et n’aie pas peur des erreurs : tu vas
     devenir une programmeuse formidable !
   </p>
 </aside>
