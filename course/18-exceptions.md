@@ -1,5 +1,9 @@
 # Exceptions : try, except, else et finally
 
+## Exceptions : le signal d'alerte du programme
+
+Une **exception** est un signal que Python envoie quand une action ne peut pas se dérouler normalement. C'est comme une alarme : « je ne peux pas transformer ce mot en nombre ». `try` dit « essaie », et `except` dit « si cette alarme arrive, voici quoi faire ». La notion a été rencontrée dans [le chapitre de démarrage](00-demarrer.md#lire-une-trace-derreur).
+
 ## Exceptions and exception handling
 
 **Exception** signifie « exception ». C'est un objet représentant une erreur ou un comportement exceptionnel pendant l'exécution.

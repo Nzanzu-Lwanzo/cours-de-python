@@ -1,5 +1,9 @@
 # Pandas 5 : séries temporelles, catégories et export
 
+## Time series : ranger les observations dans le temps
+
+Une **time series** (« série temporelle ») est une suite d'observations datées, comme la température mesurée chaque jour. Pandas peut les trier, les regrouper par semaine et calculer une moyenne sur les jours voisins.
+
 ## Convertir une date
 
 Une chaîne ne permet pas les opérations temporelles comme l'ajout d'un mois ou le regroupement par semaine.

@@ -1,5 +1,9 @@
 # Types intégrés : nombres, textes, booléens et None
 
+## Data types : sortes d'informations
+
+Un **data type** (« type de donnée ») indique quelle sorte d'information on manipule. C'est comme ranger des objets dans des boîtes différentes : les nombres servent aux calculs, les mots servent au texte et les valeurs vrai/faux servent aux décisions.
+
 ## Built-in types : types intégrés
 
 **Built-in types** signifie « types intégrés ». Ils sont disponibles directement dans Python, sans importer de bibliothèque.

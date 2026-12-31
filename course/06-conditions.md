@@ -1,5 +1,9 @@
 # 3. Conditions et logique
 
+## Condition : un croisement de chemins
+
+Une **condition** est une question dont la réponse est vraie ou fausse. Le programme peut alors choisir une route, comme à un croisement : « s'il pleut, prends le parapluie ; sinon, laisse-le à la maison ».
+
 ## Conditionals et branches : les notions anglaises
 
 **Conditionals** signifie « instructions conditionnelles ». **Branching** signifie « ramification ». Une branche est un chemin d'exécution choisi selon une condition.

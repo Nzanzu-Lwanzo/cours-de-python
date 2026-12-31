@@ -1,5 +1,9 @@
 # Pandas 2 : sélection, nettoyage et types
 
+## Cleaning data : ranger et réparer avant l'analyse
+
+**Cleaning data** (« nettoyage des données ») signifie vérifier et corriger une table avant de calculer. Comme ranger une boîte de Lego avant de construire, on repère les pièces absentes, les doublons et celles qui ne sont pas du bon type.
+
 ## Obtenir une liste de colonnes
 
 ```python

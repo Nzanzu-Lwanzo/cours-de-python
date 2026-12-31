@@ -1,5 +1,9 @@
 # FastAPI 2 : Pydantic, réponses et validation détaillée
 
+## Validation and schema : vérifier la forme d'un formulaire
+
+La **validation** vérifie que les informations reçues sont acceptables : par exemple, qu'un âge est un nombre positif. Un **schema** (« schéma ») est le plan d'un formulaire, avec ses champs et les genres de réponses autorisés.
+
 ## Modèle Pydantic
 
 ```python

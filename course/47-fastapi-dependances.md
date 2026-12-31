@@ -1,5 +1,9 @@
 # FastAPI 3 : dépendances, bases de données et services
 
+## Dependency and database : emprunter un outil et ranger durablement
+
+Une **dependency** (« dépendance ») est un outil ou un renseignement qu'une route reçoit pour faire son travail, comme un modèle prêt à utiliser. Une **database** (« base de données ») est un rangement organisé où les informations peuvent rester même après la fermeture du programme.
+
 ## Pourquoi les dépendances
 
 Une dépendance fournit une valeur à plusieurs endpoints :

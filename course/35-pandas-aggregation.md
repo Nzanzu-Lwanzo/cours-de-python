@@ -1,5 +1,9 @@
 # Pandas 4 : groupby, agrégation et tableaux croisés
 
+## Groupby : faire des petits tas pour les comparer
+
+**Groupby** signifie « regrouper par ». Imagine trier des crayons par couleur, puis compter ceux de chaque tas. Pandas regroupe les lignes selon une colonne, puis calcule un résumé pour chaque groupe.
+
 ## Groupby
 
 `groupby` sépare les lignes en groupes, applique une opération puis combine les résultats.

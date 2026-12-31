@@ -1,5 +1,9 @@
 # Machine Learning 4 : projet complet
 
+## End-to-end project : relier toutes les étapes
+
+**End-to-end** signifie « du début à la fin ». Le projet suit les données depuis leur fichier d'origine jusqu'à la prédiction, comme suivre un colis depuis l'expéditeur jusqu'à la personne qui le reçoit.
+
 ## Objectif
 
 Construire un pipeline reproductible capable de :

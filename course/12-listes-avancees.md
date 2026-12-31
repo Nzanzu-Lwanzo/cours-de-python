@@ -1,5 +1,9 @@
 # Listes avancées : itérables, unpacking, map, filter et reduce
 
+## Iterable et iterator : parcours d'une collection
+
+Un **iterable** (« objet itérable ») est comme une playlist : on peut demander ses éléments l'un après l'autre. Un **iterator** (« itérateur ») est comme le doigt qui montre la chanson suivante et se souvient de l'endroit où l'on est.
+
 ## Iterable, iterator, unpacking and higher-order functions
 
 **Iterable** signifie « objet itérable ». Il peut être parcouru élément par élément. **Iterator** signifie « itérateur » : c'est l'objet qui fournit les éléments successifs.

@@ -1,5 +1,9 @@
 # Dataclass, Enum, SOLID et exceptions métier
 
+## Dataclass and Enum : ranger des fiches et choisir un état
+
+Une **dataclass** est un plan pratique pour fabriquer des objets qui servent surtout à ranger des informations. Une **Enum** est une petite liste fermée de choix nommés, comme les feux de circulation : rouge, orange ou vert, sans inventer un quatrième feu par erreur.
+
 ## Dataclass, Enum and SOLID principles
 
 **Dataclass** signifie « classe de données ». Elle réduit le code nécessaire pour stocker des données et générer automatiquement des méthodes utiles.

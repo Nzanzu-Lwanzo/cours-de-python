@@ -1,5 +1,9 @@
 # 4. Chaînes de caractères et collections
 
+## Collections : ranger plusieurs éléments ensemble
+
+Une **collection** est un contenant pour plusieurs informations. Une liste ressemble à une rangée de casiers numérotés ; un dictionnaire ressemble à un carnet d'adresses où chaque nom mène à une information.
+
 ## Strings, sequences et collections
 
 **String** signifie « chaîne de caractères ». Une chaîne est une séquence ordonnée de caractères. Elle sert à représenter du texte : prénom, ville, phrase ou identifiant.

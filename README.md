@@ -4,25 +4,29 @@ Ce cours mène du premier programme jusqu'au Machine Learning et à une API Fast
 
 ## Public visé
 
-Les explications supposent que le lecteur n'a aucune connaissance en programmation. Le vocabulaire est introduit avant les exemples. Les noms de variables utilisés dans les exercices sont anglais.
+Ce cours s'adresse à une personne qui n'a jamais programmé. Il ne faut pas connaître les termes techniques à l'avance : chaque leçon commence par les expliquer avec des mots simples et un exemple concret, puis donne le nom anglais utilisé dans le code et la documentation.
+
+Quand un mot nouveau apparaît, la leçon doit répondre à trois questions : « Qu'est-ce que c'est ? », « À quoi ça sert ? » et « Que fait-il dans cet exemple ? ». Si une notion est détaillée plus tard, la leçon indique où la retrouver. Les noms de variables dans les exemples restent en anglais, comme dans la plupart des tutoriels Python.
 
 ## Ordre des fichiers
 
 Les fichiers du dossier [course](/home/olwanzo/codebase/pyclass/course) suivent maintenant exactement le parcours ci-dessous. Les préfixes `00` à `48` permettent de suivre les notions en ordre croissant : chaque chapitre prépare les notions suivantes.
 
-## Lire les notions dans les deux langues
+## Apprendre sans prérequis technique
 
-Dans ce cours, chaque concept important utilise d'abord son nom anglais, puis son explication en français. Cette convention prépare directement la lecture des documentations, messages d'erreur et noms d'API.
+On peut imaginer le cours comme une visite guidée : chaque fois qu'un nouvel outil apparaît, on explique d'abord ce qu'il fait et pourquoi on en a besoin, avant de demander de s'en servir.
+
+Les leçons donnent le nom anglais, sa traduction et une explication concrète. Par exemple, un **loop** (« boucle ») est comme une consigne « fais ceci pour chaque jouet dans la boîte » : on répète la même action sans la recopier pour chaque jouet.
 
 Exemples :
 
-- **Variables** : une variable est un nom qui référence une valeur ;
-- **Loops** : une boucle répète des instructions ;
-- **Functions** : une fonction regroupe une tâche réutilisable ;
-- **Exceptions** : une exception représente une erreur interrompant ou modifiant le déroulement normal ;
-- **Arrays** : un tableau NumPy organise des données numériques selon une ou plusieurs dimensions ;
-- **DataFrames** : un DataFrame Pandas représente une table nommée ;
-- **Endpoints** : un endpoint FastAPI associe une URL et une méthode HTTP à une fonction Python.
+- **Variables** : des noms servant à retrouver des informations, comme les étiquettes sur des boîtes ;
+- **Loops** : des boucles répétant une action, comme vérifier chaque jouet d'une boîte ;
+- **Functions** : des fonctions regroupant des étapes sous un nom, comme une recette que l'on peut refaire ;
+- **Exceptions** : des signaux annonçant qu'une opération ne peut pas continuer normalement ;
+- **Arrays** : des tableaux NumPy rangeant des nombres dans une grille ;
+- **DataFrames** : des tables Pandas avec des noms de colonnes, comme un tableau de suivi ;
+- **Endpoints** : des portes d'entrée d'une API, chacune répondant à une demande précise.
 
 Ne traduisez pas automatiquement les noms anglais dans le code. Les symboles `for`, `while`, `def`, `class`, `except`, `np.array`, `DataFrame` et `@app.get` ont exactement les noms utilisés par Python.
 
@@ -32,25 +36,48 @@ Pour reconnaître rapidement les concepts :
 - lis ensuite la traduction française ;
 - identifiez l'objectif du concept ;
 - suivez son fonctionnement étape par étape ;
-- relisez l'exemple en isolant les valeurs d'entrée, les transformations et le résultat.
+- relisez l'exemple en isolant ce qui entre, ce que le code change et ce qui sort ;
+- ne mémorisez pas un terme avant d'avoir compris à quoi il sert.
 
 - [Consulter le glossaire bilingue complet](course/25-glossaire-bilingue.md)
 
 ## Installation
 
-Python 3.10 ou supérieur est recommandé. Vérifiez l'installation :
+Commencez par [installer Python et VS Code](course/00-demarrer.md). Pour exécuter les exemples, ouvrez le terminal (la fenêtre où l'on écrit des commandes) dans le dossier du projet.
 
-```bash
-python --version
+Les commandes suivantes créent une petite installation isolée appelée **environnement virtuel**. Elle garde les outils du cours séparés des autres projets ; les détails se trouvent dans [Méthode de projet](course/26-methode-projet.md).
+
+Créer l'environnement :
+
+```powershell
+# Windows
+py -m venv .venv
 ```
 
-Créez ensuite un environnement virtuel puis installez les outils du cours :
+```bash
+# macOS ou Linux
+python3 -m venv .venv
+```
+
+L'activer :
+
+```powershell
+# Windows PowerShell
+.\.venv\Scripts\Activate.ps1
+```
 
 ```bash
-python -m venv .venv
-python -m pip install --upgrade pip
+# macOS ou Linux
+source .venv/bin/activate
+```
+
+Puis installer les bibliothèques nécessaires aux exemples :
+
+```bash
 python -m pip install numpy pandas matplotlib scikit-learn fastapi "uvicorn[standard]" pytest jupyter
 ```
+
+`pip` est l'outil qui installe les bibliothèques Python. `python -m pip` le lance dans l'environnement actif pour éviter de les installer au mauvais endroit.
 
 ## 1. Démarrage
 

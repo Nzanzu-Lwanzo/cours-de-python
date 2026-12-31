@@ -1,5 +1,9 @@
 # Pandas 3 : fusion, concaténation et remodelage
 
+## Merge and join : rassembler des tables correspondantes
+
+Un **merge** ou **join** (« fusion ») rassemble des informations de deux tables grâce à une valeur commune, comme réunir deux listes grâce au numéro de client. Une **concat** (« concaténation ») empile ou colle des tables les unes aux autres.
+
 ## Fusionner sur une clé
 
 Supposons deux tables :

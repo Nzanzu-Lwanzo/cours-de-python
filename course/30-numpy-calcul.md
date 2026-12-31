@@ -1,5 +1,9 @@
 # NumPy 4 : agrégations, opérations et broadcasting
 
+## Aggregation et broadcasting : résumer et adapter les calculs
+
+Une **aggregation** (« agrégation ») résume plusieurs nombres en un résultat, comme additionner toutes les pièces d'une tirelire. Le **broadcasting** (« diffusion ») permet d'appliquer une valeur ou un petit tableau à un tableau plus grand quand leurs formes s'accordent ; imagine ajouter la même taxe à chaque prix d'une liste.
+
 ## Agrégations
 
 Une agrégation réduit plusieurs valeurs à une seule ou à moins de valeurs.

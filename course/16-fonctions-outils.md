@@ -1,5 +1,9 @@
 # Lambda, générateurs, décorateurs et annotations
 
+## Petits outils autour d'une fonction
+
+Une **lambda** est une petite fonction jetable, un **generator** (« générateur ») donne les résultats un par un, un **decorator** (« décorateur ») ajoute une étape autour d'une fonction, et les **type hints** (« indications de type ») sont des étiquettes qui expliquent quels genres de valeurs sont attendus.
+
 ## Lambda, generator, decorator and type hints
 
 **Lambda** signifie « fonction lambda ». C'est une fonction anonyme courte souvent utilisée comme argument temporaire.

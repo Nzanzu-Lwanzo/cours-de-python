@@ -1,5 +1,9 @@
 # 15. Méthode de travail et projet final
 
+## Project : organiser son travail
+
+Un **project** (« projet ») est un dossier qui rassemble les fichiers nécessaires à une tâche. Imagine un cartable : les cahiers, feuilles et crayons sont rangés à des endroits prévus pour les retrouver facilement.
+
 ## Environnement virtuel (virtual environment)
 
 Un **virtual environment**, souvent appelé **venv**, est un espace Python isolé associé à un projet. On y installe les bibliothèques nécessaires au projet sans modifier l'installation Python globale ni les bibliothèques des autres projets.

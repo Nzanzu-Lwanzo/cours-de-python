@@ -1,5 +1,9 @@
 # Attributs, propriétés, héritage et classes abstraites
 
+## Inheritance and property : réutiliser un plan
+
+L'**inheritance** (« héritage ») permet de créer un plan spécialisé à partir d'un plan existant : une voiture de course garde les éléments d'une voiture normale et ajoute des particularités. Une **property** (« propriété ») est une porte contrôlée pour lire ou modifier une information de l'objet.
+
 ## Properties, inheritance and abstraction
 
 **Property** signifie « propriété ». Elle fournit une interface contrôlée pour lire ou modifier un attribut.

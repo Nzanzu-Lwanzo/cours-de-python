@@ -1,5 +1,9 @@
 # Opérations arithmétiques et opérateurs d'affectation
 
+## Operators : signes qui font agir les valeurs
+
+Un **operator** (« opérateur ») est un signe comme `+` ou `*` qui indique quoi faire avec des valeurs. Ces valeurs sont les **operands** (« opérandes »). Dans `3 + 2`, l'ordinateur prend 3 et 2, puis applique l'addition.
+
 ## Operators, operands and precedence
 
 **Operators** signifie « opérateurs ». Un opérateur est un symbole demandant une opération. `+`, `-`, `*`, `//`, `%` et `**` sont des opérateurs arithmétiques.

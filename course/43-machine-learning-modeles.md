@@ -1,5 +1,9 @@
 # Machine Learning 3 : régression, classification et métriques
 
+## Regression and classification : choisir quel genre de réponse chercher
+
+Une **regression** (« régression ») prédit un nombre, comme un prix. Une **classification** (« classification ») choisit une étiquette, comme « spam » ou « pas spam ». Une **metric** (« mesure de performance ») est une note qui aide à savoir si les réponses du modèle sont souvent correctes.
+
 ## Régression
 
 La régression produit une valeur continue.
