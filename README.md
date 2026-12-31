@@ -160,3 +160,14 @@ Générer le site statique :
 ```bash
 python -m mkdocs build --strict
 ```
+
+## Déploiement GitHub Pages
+
+Dans `Settings -> Pages -> Build and deployment -> Source`, sélectionner **GitHub Actions**. Ce réglage ne peut pas être activé de manière fiable uniquement depuis le workflow : la source du dépôt doit autoriser GitHub Pages.
+
+Après l'activation :
+
+1. pousser sur la branche `main` ;
+2. attendre le job `build` ;
+3. attendre le job `deploy` ;
+4. ouvrir l'URL affichée dans `Settings -> Pages`.

@@ -1,3 +1,26 @@
+body:has(.course-hero) .md-sidebar {
+  display: none;
+}
+
+body:has(.course-hero) .md-content {
+  max-width: none;
+}
+
+body:has(.course-hero) .md-grid {
+  max-width: none;
+}
+
+body:has(.course-hero) .md-main__inner {
+  max-width: none;
+}
+
+.course-404 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
 :root {
   --course-ink: #2f2747;
   --course-purple: #7559a6;
