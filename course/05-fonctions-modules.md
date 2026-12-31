@@ -1,5 +1,18 @@
 # 6. Fonctions, modules et packages
 
+## Functions : fonctions réutilisables
+
+**Functions** signifie « fonctions ». Une fonction est une unité nommée qui reçoit éventuellement des données, exécute des instructions et renvoie éventuellement une valeur.
+
+Une fonction sert à donner un nom à une opération, éviter les répétitions et tester une tâche isolée.
+
+Une fonction contient généralement :
+
+1. un nom ;
+2. des paramètres ;
+3. un corps indenté ;
+4. éventuellement une valeur `return`.
+
 ## Fonction
 
 Une fonction regroupe une tâche réutilisable :

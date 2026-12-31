@@ -1,5 +1,15 @@
 # Lambda, générateurs, décorateurs et annotations
 
+## Lambda, generator, decorator and type hints
+
+**Lambda** signifie « fonction lambda ». C'est une fonction anonyme courte souvent utilisée comme argument temporaire.
+
+**Generator** signifie « générateur ». Il produit les valeurs une à une, seulement lorsqu'elles sont demandées.
+
+**Decorator** signifie « décorateur ». Il enveloppe une fonction pour ajouter un comportement sans modifier son corps principal.
+
+**Type hints** signifie « indications de type ». Elles documentent les types attendus dans le code et peuvent être analysées par des outils externes.
+
 ## Lambda
 
 Une lambda est une petite fonction anonyme :

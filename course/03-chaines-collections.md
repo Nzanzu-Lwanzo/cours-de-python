@@ -1,5 +1,13 @@
 # 4. Chaînes de caractères et collections
 
+## Strings, sequences et collections
+
+**String** signifie « chaîne de caractères ». Une chaîne est une séquence ordonnée de caractères. Elle sert à représenter du texte : prénom, ville, phrase ou identifiant.
+
+**Sequence** signifie « séquence ». Une séquence possède des éléments placés dans un ordre, avec une position permettant d'accéder à chacun.
+
+**Collection** signifie « collection ». Une collection est un ensemble d'éléments manipulés ensemble. Une liste, un tuple, un dictionnaire et un ensemble sont des collections, mais ils ne se comportent pas exactement de la même façon.
+
 ## Chaînes
 
 ```python

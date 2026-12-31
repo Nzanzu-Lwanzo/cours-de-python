@@ -1,5 +1,11 @@
 # Exceptions : try, except, else et finally
 
+## Exceptions and exception handling
+
+**Exception** signifie « exception ». C'est un objet représentant une erreur ou un comportement exceptionnel pendant l'exécution.
+
+**Exception handling** signifie « gestion des exceptions ». Le programme utilise `try` pour surveiller un bloc, `except` pour gérer un type précis, `else` pour agir uniquement sans erreur et `finally` pour exécuter une logique finale.
+
 ## Lire une erreur
 
 Une exception interrompt normalement le programme.

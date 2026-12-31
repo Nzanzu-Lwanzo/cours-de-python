@@ -1,5 +1,11 @@
 # Boucles avancées : break, continue, pass et else
 
+## Loop control statements
+
+**Loop control statements** signifie « instructions de contrôle de boucle ». Elles modifient le comportement normal d'une boucle.
+
+Une boucle normale suit cette structure : choisir un élément, exécuter le corps, revenir au début. `break` rompt immédiatement cette répétition. `continue` termine seulement le tour courant. `pass` ne fait rien. `else` peut exécuter une logique lorsque aucune rupture `break` n'a arrêté la boucle.
+
 ## break
 
 `break` arrête immédiatement la boucle.

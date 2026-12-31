@@ -1,5 +1,15 @@
 # 8. Bases de la programmation orientée objet
 
+## Object-oriented programming : programmation orientée objet
+
+**Object-oriented programming**, souvent abrégé **OOP**, signifie « programmation orientée objet ». Elle organise le code autour d'objets représentant des concepts du programme.
+
+Un objet est utile lorsqu'il associe :
+
+- des données : par exemple `balance` pour un compte ;
+- des opérations : par exemple `deposit()` pour ajouter de l'argent ;
+- des règles : par exemple empêcher un dépôt négatif.
+
 ## Pourquoi une classe
 
 Une classe décrit un type d'objet. Une instance représente un objet particulier.

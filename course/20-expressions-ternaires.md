@@ -1,5 +1,9 @@
 # Expressions conditionnelles ternaires
 
+## Conditional expression
+
+**Conditional expression** signifie « expression conditionnelle ». Elle produit une valeur choisie selon une condition. Elle diffère de l'**if statement**, qui exécute un bloc ou un autre.
+
 ## Principe
 
 Une expression ternaire sélectionne une valeur en une ligne :

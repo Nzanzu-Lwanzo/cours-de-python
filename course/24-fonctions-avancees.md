@@ -1,5 +1,11 @@
 # Arguments avancés : nommé, *args, **kwargs et récursion
 
+## Arguments and recursion
+
+**Arguments** signifie « arguments ». Ce sont les valeurs envoyées à une fonction. **Parameters** signifie « paramètres » : les noms déclarés dans la fonction pour recevoir ces valeurs.
+
+**Recursion** signifie « récursion ». Une fonction récursive s'appelle elle-même. Elle est sûre uniquement si chaque appel se rapproche d'une condition d'arrêt.
+
 ## Arguments positionnels et nommés
 
 ```python

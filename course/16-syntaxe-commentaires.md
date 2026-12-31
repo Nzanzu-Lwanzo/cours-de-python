@@ -1,5 +1,13 @@
 # Syntaxe, indentation et commentaires
 
+## Syntax : syntaxe et code structure
+
+**Syntax** signifie « syntaxe ». La syntaxe est l'ensemble des règles définissant le texte acceptable par Python.
+
+**Statement** signifie « instruction ». Une instruction demande une action : affecter une variable, afficher une valeur, prendre une décision ou appeler une fonction.
+
+**Block** signifie « bloc ». Un bloc est un groupe d'instructions liées par indentation. Python utilise l'indentation au lieu d'accolades pour reconnaître les membres du bloc.
+
 ## Syntaxe
 
 La syntaxe est l'ensemble des règles d'écriture du code. Une instruction simple occupe généralement une ligne.

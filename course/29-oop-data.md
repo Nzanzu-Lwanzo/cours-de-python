@@ -1,5 +1,13 @@
 # Dataclass, Enum, SOLID et exceptions métier
 
+## Dataclass, Enum and SOLID principles
+
+**Dataclass** signifie « classe de données ». Elle réduit le code nécessaire pour stocker des données et générer automatiquement des méthodes utiles.
+
+**Enum** signifie « énumération ». Elle représente un nombre limité de valeurs nommées.
+
+**SOLID principles** signifie « principes SOLID ». Ils forment cinq lignes directrices visant à rendre les conceptions orientées objet plus faciles à maintenir.
+
 ## Dataclass
 
 Une dataclass réduit le code pour une structure de données :

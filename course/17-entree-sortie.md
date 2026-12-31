@@ -1,5 +1,13 @@
 # Saisie utilisateur et affichage formaté
 
+## Input, output and formatted strings
+
+**Input** signifie « saisie ». Une donnée d'entrée vient de l'utilisateur, d'un fichier, d'une API ou d'un autre système.
+
+**Output** signifie « sortie ». Une donnée de sortie est affichée, stockée ou renvoyée.
+
+**Formatted string** signifie « chaîne formatée ». Une f-string combine du texte fixe et des expressions dont les valeurs sont insérées.
+
 ## print
 
 La fonction `print()` affiche une ou plusieurs valeurs dans le terminal.

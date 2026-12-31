@@ -1,5 +1,13 @@
 # Opérations arithmétiques et opérateurs d'affectation
 
+## Operators, operands and precedence
+
+**Operators** signifie « opérateurs ». Un opérateur est un symbole demandant une opération. `+`, `-`, `*`, `//`, `%` et `**` sont des opérateurs arithmétiques.
+
+**Operands** signifie « opérandes ». Les opérandes sont les valeurs placées autour d'un opérateur. Dans `10 + 3`, `10` et `3` sont les opérandes.
+
+**Precedence** signifie « priorité ». Elle indique quels calculs sont effectués en premier. Python calcule les puissances, puis les produits ou divisions, puis les additions ou soustractions. Les parenthèses modifient cette priorité.
+
 ## Opérateurs arithmétiques
 
 ```python

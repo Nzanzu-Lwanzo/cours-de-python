@@ -1,5 +1,13 @@
 # 1. Installer Python et écrire son premier programme
 
+## Runtime, interpreter and terminal
+
+**Runtime** signifie « environnement d'exécution ». Il désigne le moment et l'environnement pendant lesquels Python démarre et exécute les instructions.
+
+**Interpreter** signifie « interpréteur ». C'est le programme Python qui lit le code, vérifie son syntaxe, puis demande au système d'exécuter les opérations.
+
+**Terminal** signifie « terminal ». C'est une interface texte qui lance `python`, installe des packages et affiche les sorties.
+
 ## Pourquoi apprendre Python ?
 
 Un ordinateur ne comprend pas une phrase comme « calcule le chiffre d'affaires ». Il suit des instructions précisées dans un langage. Python est conçu pour rendre ces instructions lisibles par les humains.

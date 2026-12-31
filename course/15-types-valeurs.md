@@ -1,5 +1,11 @@
 # Types intégrés : nombres, textes, booléens et None
 
+## Built-in types : types intégrés
+
+**Built-in types** signifie « types intégrés ». Ils sont disponibles directement dans Python, sans importer de bibliothèque.
+
+Python doit connaître un type pour savoir quelles opérations sont légales. Par exemple, `10 * 3` calcule `30`, mais `"10" * 3` produit `"101010"` parce que `"10"` est une chaîne. La présence ou l'absence de guillemets change donc complètement la signification.
+
 ## Découvrir le type
 
 Un type décrit les opérations possibles sur une valeur. `type()` permet de l'inspecter.

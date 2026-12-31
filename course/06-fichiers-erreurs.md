@@ -1,5 +1,11 @@
 # 7. Fichiers, erreurs et qualité du code
 
+## File handling et exceptions
+
+**File handling** signifie « gestion des fichiers ». Python peut ouvrir un fichier, lire son contenu, écrire dedans et fermer la ressource.
+
+**Exceptions** signifie « exceptions ». Une exception représente une situation inattendue pendant l'exécution. Elle peut être prévue, capturée et transformée en un message clair.
+
 ## Lire et écrire un fichier texte
 
 ```python

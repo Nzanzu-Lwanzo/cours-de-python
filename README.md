@@ -6,6 +6,32 @@ Ce cours mène du premier programme jusqu'au Machine Learning et à une API Fast
 
 Les explications supposent que le lecteur n'a aucune connaissance en programmation. Le vocabulaire est introduit avant les exemples. Les noms de variables utilisés dans les exercices sont anglais.
 
+## Lire les notions dans les deux langues
+
+Dans ce cours, chaque concept important utilise d'abord son nom anglais, puis son explication en français. Cette convention prépare directement la lecture des documentations, messages d'erreur et noms d'API.
+
+Exemples :
+
+- **Variables** : une variable est un nom qui référence une valeur ;
+- **Loops** : une boucle répète des instructions ;
+- **Functions** : une fonction regroupe une tâche réutilisable ;
+- **Exceptions** : une exception représente une erreur interrompant ou modifiant le déroulement normal ;
+- **Arrays** : un tableau NumPy organise des données numériques selon une ou plusieurs dimensions ;
+- **DataFrames** : un DataFrame Pandas représente une table nommée ;
+- **Endpoints** : un endpoint FastAPI associe une URL et une méthode HTTP à une fonction Python.
+
+Ne traduisez pas automatiquement les noms anglais dans le code. Les symboles `for`, `while`, `def`, `class`, `except`, `np.array`, `DataFrame` et `@app.get` ont exactement les noms utilisés par Python.
+
+Pour reconnaître rapidement les concepts :
+
+- cherchez d'abord le titre anglais ;
+- lis ensuite la traduction française ;
+- identifiez l'objectif du concept ;
+- suivez son fonctionnement étape par étape ;
+- relisez l'exemple en isolant les valeurs d'entrée, les transformations et le résultat.
+
+- [Consulter le glossaire bilingue complet](course/48-glossaire-bilingue.md)
+
 ## Installation
 
 Python 3.10 ou supérieur est recommandé. Vérifiez l'installation :
@@ -64,47 +90,48 @@ python -m pip install numpy pandas matplotlib scikit-learn fastapi "uvicorn[stan
 
 24. [Expressions régulières](course/34-regex.md)
 25. [Tests unitaires avec pytest](course/35-tests.md)
-26. [Méthode de travail, environnement et projet](course/14-methode-projet.md)
+26. [Glossaire bilingue des concepts anglais](course/48-glossaire-bilingue.md)
+27. [Méthode de travail, environnement et projet](course/14-methode-projet.md)
 
 ## 7. NumPy : calcul scientifique
 
-27. [Premiers tableaux NumPy](course/08-numpy.md)
-28. [Types, formes et création de tableaux](course/37-numpy-types.md)
-29. [Indexation, slicing et masques](course/30-numpy-avance.md)
-30. [Agrégations, opérations et broadcasting](course/38-numpy-calcul.md)
-31. [Valeurs aléatoires, algèbre linéaire et vues](course/39-numpy-algebre.md)
+28. [Premiers tableaux NumPy](course/08-numpy.md)
+29. [Types, formes et création de tableaux](course/37-numpy-types.md)
+30. [Indexation, slicing et masques](course/30-numpy-avance.md)
+31. [Agrégations, opérations et broadcasting](course/38-numpy-calcul.md)
+32. [Valeurs aléatoires, algèbre linéaire et vues](course/39-numpy-algebre.md)
 
 ## 8. Pandas : données tabulaires
 
-32. [Series, DataFrames et inspection](course/09-pandas.md)
-33. [Sélection, nettoyage et types](course/40-pandas-nettoyage.md)
-34. [Fusion, concaténation et remodelage](course/31-pandas-avance.md)
-35. [Groupby, agrégations et tableaux croisés](course/41-pandas-aggregation.md)
-36. [Séries temporelles, catégories et export](course/32-pandas-donnees.md)
+33. [Series, DataFrames et inspection](course/09-pandas.md)
+34. [Sélection, nettoyage et types](course/40-pandas-nettoyage.md)
+35. [Fusion, concaténation et remodelage](course/31-pandas-avance.md)
+36. [Groupby, agrégations et tableaux croisés](course/41-pandas-aggregation.md)
+37. [Séries temporelles, catégories et export](course/32-pandas-donnees.md)
 
 ## 9. Visualisation
 
-37. [Principes de visualisation et Matplotlib](course/10-visualisation.md)
-38. [Graphiques statistiques, styles et sous-graphiques](course/42-visualisation-avance.md)
+38. [Principes de visualisation et Matplotlib](course/10-visualisation.md)
+39. [Graphiques statistiques, styles et sous-graphiques](course/42-visualisation-avance.md)
 
 ## 10. Statistiques
 
-39. [Statistiques descriptives détaillées](course/11-statistiques.md)
-40. [Probabilités, distributions et tests](course/43-statistiques-avance.md)
+40. [Statistiques descriptives détaillées](course/11-statistiques.md)
+41. [Probabilités, distributions et tests](course/43-statistiques-avance.md)
 
 ## 11. Machine Learning
 
-41. [Premier modèle et séparation entraînement/test](course/12-machine-learning.md)
-42. [Prétraitement, validation croisée et pipelines](course/33-machine-learning-avance.md)
-43. [Régression, classification et métriques approfondies](course/44-machine-learning-modeles.md)
-44. [Projet Machine Learning complet](course/45-machine-learning-projet.md)
+42. [Premier modèle et séparation entraînement/test](course/12-machine-learning.md)
+43. [Prétraitement, validation croisée et pipelines](course/33-machine-learning-avance.md)
+44. [Régression, classification et métriques approfondies](course/44-machine-learning-modeles.md)
+45. [Projet Machine Learning complet](course/45-machine-learning-projet.md)
 
 ## 12. FastAPI
 
-45. [Premier serveur et routage HTTP](course/13-fastapi.md)
-46. [Pydantic, paramètres et réponses](course/46-fastapi-pydantic.md)
-47. [Dépendances, bases de données et services](course/36-fastapi-avance.md)
-48. [Authentification, tests, déploiement et modèle de prédiction](course/47-fastapi-production.md)
+46. [Premier serveur et routage HTTP](course/13-fastapi.md)
+47. [Pydantic, paramètres et réponses](course/46-fastapi-pydantic.md)
+48. [Dépendances, bases de données et services](course/36-fastapi-avance.md)
+49. [Authentification, tests, déploiement et modèle de prédiction](course/49-fastapi-production.md)
 
 ## Résultat attendu
 

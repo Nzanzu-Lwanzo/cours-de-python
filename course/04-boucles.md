@@ -1,5 +1,17 @@
 # 5. Boucles et itérations
 
+## Loops : ce que signifie boucle
+
+**Loops** signifie « boucles ». Une boucle est une structure qui répète une séquence d'instructions.
+
+Elle sert lorsque une même opération doit être appliquée à plusieurs observations : vérifier chaque vente, lire chaque ligne, transformer chaque température ou envoyer chaque e-mail.
+
+Il faut toujours distinguer trois éléments :
+
+1. les données parcourues ;
+2. l'instruction qui s'exécute à chaque tour ;
+3. la règle qui indique quand arrêter.
+
 ## Boucle `for`
 
 Une boucle répète des instructions pour chaque élément :

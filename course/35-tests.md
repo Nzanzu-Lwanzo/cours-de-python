@@ -1,5 +1,11 @@
 # Tests unitaires avec pytest
 
+## Unit testing and assertions
+
+**Unit testing** signifie « test unitaire ». Un test vérifie automatiquement qu'une petite unité de code produit le résultat attendu.
+
+**Assertion** signifie « assertion ». Une instruction `assert` vérifie une condition. Si elle est fausse, pytest signale précisément l'échec.
+
 ## Pourquoi tester
 
 Un test vérifie automatiquement qu'une fonction respecte une règle.

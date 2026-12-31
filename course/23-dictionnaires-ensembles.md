@@ -1,5 +1,13 @@
 # Dictionnaires, ensembles et compréhensions
 
+## Dictionary, set and comprehension
+
+**Dictionary** signifie « dictionnaire ». Chaque élément associe une clé à une valeur. **Key** signifie « clé » et **value** signifie « valeur ».
+
+**Set** signifie « ensemble ». Il sert aux valeurs uniques, aux intersections et aux différences.
+
+**Comprehension** signifie « compréhension ». C'est une syntaxe compacte qui construit une nouvelle collection en parcourant une source.
+
 ## Dictionnaire
 
 Un dictionnaire associe une clé unique à une valeur.

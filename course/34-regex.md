@@ -1,5 +1,11 @@
 # Expressions régulières
 
+## Regular expressions
+
+**Regular expression**, ou **regex**, signifie « expression régulière ». C'est un motif décrivant quelle forme doit avoir un texte.
+
+Une regex doit être lue caractère par caractère. Par exemple, `\d+` signifie « un ou plusieurs chiffres ». `\d` représente un chiffre unique ; `+` demande une répétition d'au moins une fois.
+
 ## Principe
 
 Une expression régulière décrit un motif dans du texte.

@@ -1,5 +1,19 @@
 # 2. Variables, types et expressions
 
+## Variables : notion anglaise et traduction
+
+**Variables** signifie « variables ». Une variable est un nom associé à une valeur. Elle permet au programme de conserver une donnée, de la lire plus tard et de la modifier.
+
+Prenons l'idée sous forme humaine :
+
+```text
+customer_count -> 125
+```
+
+`customer_count` est le nom. `125` est la valeur. L'affectation `=` relie ces deux éléments.
+
+Une variable ne contient pas forcément directement la donnée comme une boîte physique. Elle stocke une référence vers une valeur conservée dans la mémoire Python. Cette nuance devient utile avec les listes et dictionnaires.
+
 ## Concept
 
 Une variable donne un nom à une valeur. Python doit connaître cette valeur avant de l'utiliser.

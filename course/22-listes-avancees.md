@@ -1,5 +1,13 @@
 # Listes avancées : itérables, unpacking, map, filter et reduce
 
+## Iterable, iterator, unpacking and higher-order functions
+
+**Iterable** signifie « objet itérable ». Il peut être parcouru élément par élément. **Iterator** signifie « itérateur » : c'est l'objet qui fournit les éléments successifs.
+
+**Unpacking** signifie « déballage ». Il répartit plusieurs éléments entre plusieurs variables.
+
+**Higher-order functions** signifie « fonctions d'ordre supérieur ». `map`, `filter` et `reduce` reçoivent une fonction, puis l'appliquent à des données. Le paramètre de fonction peut être une fonction normale ou une lambda.
+
 ## Unpacking
 
 Le unpacking affecte plusieurs éléments à plusieurs variables.

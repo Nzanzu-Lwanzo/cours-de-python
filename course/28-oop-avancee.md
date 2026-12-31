@@ -1,5 +1,13 @@
 # Attributs, propriétés, héritage et classes abstraites
 
+## Properties, inheritance and abstraction
+
+**Property** signifie « propriété ». Elle fournit une interface contrôlée pour lire ou modifier un attribut.
+
+**Inheritance** signifie « héritage ». Une sous-classe reçoit les données et comportements d'une classe parente.
+
+**Abstraction** signifie « abstraction ». Elle décrit une interface ou un contrat commun sans fournir nécessairement toute l'implémentation.
+
 ## Attribut privé
 
 Python utilise `_balance` pour indiquer qu'un attribut est interne.

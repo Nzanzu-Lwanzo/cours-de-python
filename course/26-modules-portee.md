@@ -1,5 +1,13 @@
 # Modules, packages et portée des variables
 
+## Modules, packages and scope
+
+**Module** signifie « module ». Un module est un fichier `.py` contenant du code importable.
+
+**Package** signifie « paquet ». Un package regroupe plusieurs modules dans une structure de dossiers.
+
+**Scope** signifie « portée ». La portée indique les zones du code où un nom est accessible.
+
 ## Module
 
 Un module est un fichier Python.

@@ -1,5 +1,20 @@
 # 3. Conditions et logique
 
+## Conditionals et branches : les notions anglaises
+
+**Conditionals** signifie « instructions conditionnelles ». **Branching** signifie « ramification ». Une branche est un chemin d'exécution choisi selon une condition.
+
+Le programme ne suit pas toujours toutes les lignes dans le même ordre. Avec une condition, il peut prendre un chemin précis.
+
+```text
+si la température est >= 35
+    afficher "Canicule"
+sinon si la température est >= 25
+    afficher "Chaud"
+sinon
+    afficher "Température douce"
+```
+
 ## Comparer des valeurs
 
 ```python
