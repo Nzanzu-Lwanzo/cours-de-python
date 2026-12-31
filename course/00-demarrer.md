@@ -6,26 +6,26 @@ Avant d'aller plus loin, voici quelques concepts importants qu'il faudrait compr
 
 **Programming** (« programmation ») signifie écrire des instructions assez précises pour qu'un ordinateur les suive. Imagine que tu expliques à un robot comment préparer un sandwich : « prends le pain », « ajoute le fromage », « referme le pain ». Si tu sautes une étape importante, le robot ne peut pas deviner ce que tu voulais.
 
+---
+
 Un **program** (« programme ») est une suite de ces instructions. Un **code** est le texte dans lequel on écrit les instructions. Le code Python est la recette ; Python est le langage choisi pour l'écrire.
 
-## a. Runtime
-
+---
 **Runtime** signifie « temps d'exécution ». C'est le moment où le programme fonctionne : comme le moment où l'on suit une recette, après avoir fini de l'écrire. Quand tu appuies sur le bouton d'exécution ou tapes la commande dans le terminal, le programme entre dans son runtime.
 
-## b. Interpreter
-
+---
 **Interpreter** signifie « interpréteur ». C'est le programme qui lit les instructions Python et organise leur exécution. Imagine une personne qui lit une recette à voix haute, une étape après l'autre, et vérifie que chaque étape est compréhensible.
 
 L'ordinateur possède des pièces qui font les calculs, mais il ne devine pas le sens du texte écrit par une personne. L'interpréteur sert d'intermédiaire : il comprend les règles de Python et déclenche les actions correspondantes. Il peut aussi s'arrêter et expliquer qu'une instruction n'est pas écrite correctement.
 
 Par exemple, une faute dans la structure du code peut provoquer `SyntaxError`. Si le code est valide mais utilise une variable inexistante, Python peut commencer à l'exécuter puis signaler `NameError`.
 
-## c. Terminal
-
+---
 **Terminal** signifie « terminal ». C'est une application où l'on écrit des commandes sous forme de texte. On y lance Python, on exécute un fichier, on installe des packages et on lit les messages du programme. Imagine un guichet : tu tapes une demande précise et l'ordinateur affiche la réponse.
 
 Le terminal n'est pas Python lui-même : c'est un outil pour demander au **operating system** (« système d'exploitation ») de lancer Python ou une autre commande. Le système d'exploitation, comme Windows, macOS ou Linux, est le grand programme qui fait fonctionner l'ordinateur et ses applications.
 
+---
 Un **package** (« paquet logiciel ») est un outil supplémentaire écrit par d'autres personnes, que l'on peut installer pour éviter de tout programmer soi-même. Par exemple, NumPy fournit des outils de calcul sur des tableaux ; son usage est présenté au chapitre 27.
 
 ### Ouvrir un terminal sous Windows
@@ -44,7 +44,11 @@ Le terminal affiche une invite avant le curseur. Taper la commande après cette 
 
 ## Pourquoi apprendre Python ?
 
-**Data Science** (« science des données ») signifie utiliser des informations pour répondre à une question, comme trouver quel produit se vend le plus. **AI**, ou **artificial intelligence** (« intelligence artificielle »), désigne des programmes qui réalisent des tâches comme reconnaître une image ou proposer une estimation. Les exemples de modèles commencent au [chapitre 41](41-machine-learning.md).
+**Data Science** (« science des données ») signifie utiliser des grandes quantités d'informations pour répondre à des questions. Par exemple, supposons une entreprise qui vend des habits et qui veut répondre à la question : quelle est la période où les clients achètent plus de caleçons ?
+
+L'entreprise peut prendre toutes ses factures, les donner à un programme informatique qui utilise la science des données et ce programme va déterminer la période où les caleçons se vendent le plus.
+
+**AI**, ou **artificial intelligence** (« intelligence artificielle »), désigne des programmes qui réalisent des tâches comme reconnaître une image ou proposer une estimation. Ces programmes, on les appelle **modèle**. Les exemples de modèles commencent au [chapitre 41](41-machine-learning.md).
 
 Pour vous qui souhaitez apprendre ces domaines, Python peut servir à :
 
@@ -83,31 +87,6 @@ py --version
 
 Le lanceur `py` est fourni par l'installateur officiel Windows. `PATH` est une liste d'emplacements où Windows cherche les programmes quand tu tapes leur nom ; l'option d'installation aide Windows à trouver Python. Si `py` n'est pas reconnu, rouvrir le terminal ; si le problème persiste, vérifier que l'installation s'est terminée.
 
-### macOS
-
-Télécharger l'installateur depuis [python.org/downloads/macos](https://www.python.org/downloads/macos/), l'ouvrir et suivre les étapes. Puis vérifier dans Terminal :
-
-```bash
-python3 --version
-```
-
-### Linux
-
-Vérifier d'abord si Python est déjà installé :
-
-```bash
-python3 --version
-```
-
-Si Python ou le module `venv` manque, utiliser le gestionnaire de logiciels de la distribution. Un **module** est un fichier ou un outil que Python peut charger ; `venv` est l'outil qui crée un environnement séparé pour le projet, expliqué au chapitre 26. Par exemple, sur Ubuntu et Debian :
-
-```bash
-sudo apt update
-sudo apt install python3 python3-venv python3-pip
-```
-
-`apt` est le gestionnaire de logiciels utilisé par Ubuntu et Debian. `sudo` demande les droits d'administration nécessaires à l'installation système et peut demander le mot de passe de l'ordinateur. Ne lancer cette installation que si Python ou `venv` n'est pas déjà disponible.
-
 ## Installer VS Code
 
 1. Ouvrir le site officiel [code.visualstudio.com](https://code.visualstudio.com/).
@@ -137,12 +116,6 @@ Sous Windows :
 py --version
 ```
 
-Sous macOS/Linux :
-
-```bash
-python3 --version
-```
-
 La sortie doit indiquer une **version** Python, par exemple `Python 3.12.2`. Une version est un numéro qui distingue une édition du logiciel d'une autre ; le numéro exact peut différer.
 
 ## Exécuter son premier programme
@@ -159,10 +132,6 @@ Puis exécuter dans le terminal, selon le système :
 
 ```powershell
 py hello.py
-```
-
-```bash
-python3 hello.py
 ```
 
 La première commande convient à Windows ; la seconde à macOS et Linux. Sur certaines installations, `python hello.py` fonctionne également.
@@ -188,21 +157,9 @@ Si l'extension Python est installée, ouvrir la palette de commandes (**Ctrl+Shi
 
 Si plusieurs versions existent, cette sélection indique à VS Code laquelle utiliser pour ses fonctions Python. Elle peut différer de la commande d'un terminal déjà ouvert ; ouvrir un nouveau terminal si nécessaire.
 
-## Environnements virtuels
-
-Un **virtual environment** (« environnement virtuel ») isole les packages d'un projet. Sa création, son activation sous Windows/macOS/Linux et son utilisation sont expliquées dans [Méthode de projet](26-methode-projet.md#environnement-virtuel-virtual-environment).
-
-## Script Python et notebook Jupyter
-
-- **Python script** : un fichier `.py` exécute ses instructions dans l'ordre, comme lire une recette de la première étape à la dernière. Il est pratique pour les scripts et applications.
-- **Jupyter notebook** : un fichier `.ipynb` ressemble à un cahier de laboratoire avec des cases appelées **cells** (« cellules »). Chaque cellule contient du code ou du texte et peut être exécutée séparément.
-
-Un notebook ne remplace pas les bases de Python : les mêmes variables, conditions, boucles et fonctions s'y appliquent. Jupyter et les packages seront installés dans l'environnement virtuel du projet quand ils seront nécessaires (chapitre 26).
-
 ## En cas de problème
 
 - **`py` n'est pas reconnu sous Windows** : rouvrir le terminal ; si le problème persiste, vérifier l'installation de Python depuis l'installateur officiel.
-- **`python3` n'est pas reconnu sur macOS/Linux** : vérifier que Python est installé avec la méthode officielle du système.
 - **VS Code ne trouve pas Python** : lancer **Python: Select Interpreter** et choisir l'interpréteur installé.
 - **`hello.py` est introuvable** : vérifier que le terminal se trouve dans le dossier contenant le fichier. Ouvrir ce dossier dans VS Code peut simplifier cela.
 - **Le programme semble bloqué** : il peut attendre une saisie. Pour interrompre un programme en cours, appuyer sur **Ctrl+C** dans le terminal.
