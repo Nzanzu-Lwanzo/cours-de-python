@@ -37,6 +37,15 @@ hide:
   </div>
 </div>
 
+<aside class="course-sister-note" aria-label="Petit mot d'encouragement">
+  <span aria-hidden="true">💖</span>
+  <p>
+    À ma petite sœur : je te souhaite plein de belles découvertes en apprenant.
+    Avance à ton rythme, amuse-toi et n’aie pas peur des erreurs : tu peux
+    devenir une programmeuse formidable !
+  </p>
+</aside>
+
 <div class="course-stats" aria-label="Contenu du cours">
   <div><strong>49</strong><span>chapitres</span></div>
   <div><strong>12</strong><span>parcours</span></div>

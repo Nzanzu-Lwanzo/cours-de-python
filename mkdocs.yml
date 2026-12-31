@@ -29,6 +29,7 @@ theme:
         name: Passer en mode clair
   features:
     - navigation.sections
+    - navigation.footer
     - navigation.top
     - navigation.tracking
     - search.highlight
