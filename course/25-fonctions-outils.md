@@ -1,0 +1,80 @@
+# Lambda, générateurs, décorateurs et annotations
+
+## Lambda
+
+Une lambda est une petite fonction anonyme :
+
+```python
+double = lambda value: value * 2
+print(double(5))
+```
+
+Elle est utile avec `sorted`, `map` ou `filter`, mais une fonction nommée reste préférable pour une logique complexe.
+
+## Générateurs
+
+Une fonction générateur utilise `yield` et produit les valeurs une à une :
+
+```python
+def read_numbers(limit):
+    number = 0
+    while number < limit:
+        yield number
+        number += 1
+
+for number in read_numbers(5):
+    print(number)
+```
+
+Les générateurs peuvent éviter de conserver toute une grande liste en mémoire.
+
+## Itérateur paresseux
+
+`range()` est lui aussi lazy : il ne construit pas chaque entier avant d'être nécessaire.
+
+```python
+values = (number ** 2 for number in range(1000000))
+print(next(values))
+```
+
+## Décorateurs
+
+Un décorateur enveloppe une fonction pour ajouter un comportement.
+
+```python
+import time
+
+def measure_time(function):
+    def wrapper(*args, **kwargs):
+        start = time.perf_counter()
+        result = function(*args, **kwargs)
+        elapsed = time.perf_counter() - start
+        print(f"Durée : {elapsed:.6f} s")
+        return result
+    return wrapper
+
+@measure_time
+def calculate_total(values):
+    return sum(values)
+```
+
+FastAPI utilise beaucoup cette idée avec `@app.get(...)`.
+
+## Type hints
+
+Les annotations décrivent les types attendus :
+
+```python
+def calculate_average(values: list[float]) -> float:
+    return sum(values) / len(values)
+```
+
+Les annotations servent aux éditeurs, aux vérificateurs statiques et à Pydantic. Elles ne garantissent pas automatiquement les types à l'exécution.
+
+## Exercices
+
+1. Créer une lambda retournant le carré d'un nombre.
+2. Créer un générateur lisant des nombres pairs.
+3. Ajouter des annotations à une fonction de moyenne.
+
+**Résultat attendu :** la lambda donne `81` pour `9`, le générateur produit `0, 2, 4, 6...`, et la fonction annotée accepte une liste numérique puis renvoie un float.
