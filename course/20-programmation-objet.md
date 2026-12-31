@@ -1,5 +1,9 @@
 # 8. Bases de la programmation orientée objet
 
+## Class and object : plan et objet fabriqué
+
+Une **class** (« classe ») est un plan de fabrication, comme le dessin d'une maison. Un **object** (« objet ») est une maison concrète construite à partir de ce plan. On peut fabriquer plusieurs maisons différentes avec le même dessin.
+
 ## Object-oriented programming : programmation orientée objet
 
 **Object-oriented programming**, souvent abrégé **OOP**, signifie « programmation orientée objet ». Elle organise le code autour d'objets représentant des concepts du programme.

@@ -1,5 +1,9 @@
 # NumPy 5 : valeurs aléatoires, algèbre linéaire et reproductibilité
 
+## Randomness and linear algebra : tirages et calculs de grilles
+
+Une valeur **random** (« aléatoire ») est comme un tirage au sort. Une **matrix** (« matrice ») est une grille de nombres. L'algèbre linéaire rassemble les règles permettant de calculer avec ces grilles, par exemple pour résoudre plusieurs équations en même temps.
+
 ## Générateur aléatoire
 
 N'utilisez pas `np.random.seed` avec le style ancien dans du nouveau code. Utilisez un générateur moderne :

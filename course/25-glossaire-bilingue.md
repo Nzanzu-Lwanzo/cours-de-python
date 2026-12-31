@@ -1,5 +1,7 @@
 # Glossaire bilingue : reconnaître les concepts anglais
 
+Ce glossaire est un dictionnaire de secours, pas une liste à mémoriser. Chaque mot anglais est suivi d'une explication française courte. Si une définition est trop compacte, ouvrir le chapitre indiqué dans le sommaire pour voir un exemple pas à pas.
+
 ## Fondamentaux
 
 - **Variable** : nom faisant référence à une valeur.

@@ -1,5 +1,9 @@
 # Dictionnaires, ensembles et compréhensions
 
+## Dictionary et set : deux sortes de paniers
+
+Un **dictionary** (« dictionnaire ») est comme un carnet où une étiquette retrouve une information, par exemple `name` retrouve `"Awa"`. Un **set** (« ensemble ») est comme un panier qui ne garde qu'une seule copie de chaque objet.
+
 ## Dictionary, set and comprehension
 
 **Dictionary** signifie « dictionnaire ». Chaque élément associe une clé à une valeur. **Key** signifie « clé » et **value** signifie « valeur ».

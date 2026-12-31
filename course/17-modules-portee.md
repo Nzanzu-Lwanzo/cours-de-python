@@ -1,5 +1,9 @@
 # Modules, packages et portée des variables
 
+## Modules and packages : boîtes à outils de code
+
+Un **module** est un fichier Python que l'on peut réutiliser. Un **package** est un dossier qui rassemble plusieurs modules, comme une boîte qui contient plusieurs outils. La **scope** (« portée ») indique depuis quelles parties du programme un nom est visible.
+
 ## Modules, packages and scope
 
 **Module** signifie « module ». Un module est un fichier `.py` contenant du code importable.

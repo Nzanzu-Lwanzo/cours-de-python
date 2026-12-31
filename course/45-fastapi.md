@@ -1,20 +1,32 @@
 # FastAPI 1 : comprendre une API HTTP
 
-## API et HTTP
+## API : un menu de demandes pour deux programmes
 
-Une API permet à deux programmes de communiquer. HTTP est un protocole de requêtes et réponses.
+Une **API** (« interface de programmation ») est une façon convenue pour deux programmes de se parler. Imagine le menu d'un restaurant : le client choisit une demande connue, le serveur la transmet à la cuisine et rapporte la réponse.
 
-Une requête contient généralement :
+## HTTP : les règles du message
 
-- une méthode : GET, POST, PUT, DELETE ;
-- une URL ;
-- des paramètres ;
-- parfois un corps JSON ;
-- parfois des en-têtes.
+**HTTP** est le nom des règles souvent utilisées pour envoyer ces demandes sur le Web. Une demande dit ce que l'on veut ; la réponse indique si cela a réussi et peut contenir des données. Dans cette leçon, imagine HTTP comme les règles d'un jeu de société : les deux côtés doivent utiliser les mêmes règles pour se comprendre.
+
+Un **URL** est l'adresse d'une ressource sur le Web, comme l'adresse d'une maison. Une **request** (« requête ») est la demande envoyée à cette adresse ; une **response** (« réponse ») est ce que le serveur renvoie.
+
+La requête peut contenir une méthode, des en-têtes et un corps. Imagine une enveloppe : les en-têtes sont les informations écrites à l'extérieur, et le corps est la lettre à l'intérieur. **JSON** est une façon d'écrire des données en texte avec des noms et des valeurs, par exemple `{"name": "Awa"}`.
+
+## Les morceaux d'une demande Web
+
+Un programme qui attend des demandes s'appelle ici un **server** (« serveur »). Il ressemble au comptoir d'un restaurant : il attend une commande, la traite et rapporte une réponse. Dans les exemples ci-dessous, le serveur FastAPI tourne sur ton ordinateur.
+
+Une demande contient généralement :
+
+- une **method** (« méthode »), qui indique l'action voulue : `GET` demande une information, `POST` envoie une nouvelle information, `PUT` demande un remplacement ou une mise à jour, et `DELETE` demande une suppression ;
+- une **URL**, l'adresse de la porte à contacter ;
+- des **parameters** (« paramètres »), des informations qui précisent la demande ;
+- parfois un **body** (« corps »), le contenu principal envoyé, par exemple les caractéristiques d'une maison ;
+- parfois des **headers** (« en-têtes »), des informations supplémentaires sur la demande, comme une étiquette sur l'enveloppe.
 
 Une réponse contient :
 
-- un code HTTP ;
+- un **status code** (« code de statut »), un nombre qui résume le résultat ;
 - des en-têtes ;
 - éventuellement un corps JSON.
 
@@ -27,15 +39,20 @@ HTTP 200
 {"customer_id": 123, "name": "Awa"}
 ```
 
+Le nombre `200` signifie que la demande a réussi. Le JSON est le contenu de la réponse : un texte structuré avec le nom d'un champ et sa valeur.
+
 ## FastAPI
+
+Un **framework** est une boîte à outils qui propose déjà une organisation pour construire un programme. FastAPI est un framework pour créer des API en Python.
 
 FastAPI construit une API Python avec :
 
-- validation automatique ;
-- documentation interactive ;
-- annotations de types ;
-- support asynchrone ;
-- production via ASGI.
+- validation automatique : elle vérifie que les informations ont le bon format (la leçon suivante, [Pydantic](46-fastapi-pydantic.md), montre comment définir ces règles) ;
+- documentation interactive : une page Web qui liste les portes de l'API et permet de les essayer ;
+- annotations de types (petites indications sur les sortes de valeurs, vues au chapitre 16) ;
+- gestion des opérations qui attendent une réponse, comme une lecture sur Internet.
+
+Le fonctionnement « asynchrone » permet au serveur d'attendre une réponse lente sans rester inactif. C'est une notion avancée utilisée dans les chapitres FastAPI suivants ; elle n'est pas nécessaire pour le premier endpoint.
 
 ## Installer
 
@@ -85,6 +102,12 @@ http://127.0.0.1:8000
 http://127.0.0.1:8000/docs
 http://127.0.0.1:8000/redoc
 ```
+
+## Route, endpoint et paramètres
+
+Une **route** est un chemin dans l'adresse, comme `/customers`. Un **endpoint** est une porte précise de l'API : il combine ce chemin, une méthode telle que GET et la fonction qui répond.
+
+Un **path parameter** (« paramètre de chemin ») est une partie variable dans l'adresse, comme le numéro d'un client. Un **query parameter** (« paramètre de requête ») est une option écrite après `?` dans l'adresse.
 
 ## Paramètre de chemin
 

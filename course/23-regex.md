@@ -1,5 +1,9 @@
 # Expressions régulières
 
+## Regular expression : un patron pour trouver du texte
+
+Une **regular expression**, ou **regex**, est un patron de caractères. C'est comme un pochoir : on le pose sur un texte pour trouver ceux qui ont la bonne forme, par exemple un identifiant qui commence par `ID-` et finit par des chiffres.
+
 ## Regular expressions
 
 **Regular expression**, ou **regex**, signifie « expression régulière ». C'est un motif décrivant quelle forme doit avoir un texte.

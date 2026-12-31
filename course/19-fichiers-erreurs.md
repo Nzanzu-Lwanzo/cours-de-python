@@ -1,5 +1,9 @@
 # 7. Fichiers, erreurs et qualité du code
 
+## Files : ranger et relire des informations
+
+Un **file** (« fichier ») est comme une feuille enregistrée dans l'ordinateur. On peut la relire plus tard, contrairement à une valeur qui reste seulement dans le programme en cours. Un **path** (« chemin ») est l'adresse qui indique où se trouve cette feuille.
+
 ## File handling et exceptions
 
 **File handling** signifie « gestion des fichiers ». Python peut ouvrir un fichier, lire son contenu, écrire dedans et fermer la ressource.

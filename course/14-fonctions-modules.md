@@ -1,5 +1,9 @@
 # 6. Fonctions, modules et packages
 
+## Functions : une recette que l'on peut refaire
+
+Une **function** (« fonction ») est une recette enregistrée sous un nom. On lui donne des ingrédients (les données), elle suit ses étapes et peut rendre un résultat.
+
 ## Functions : fonctions réutilisables
 
 **Functions** signifie « fonctions ». Une fonction est une unité nommée qui reçoit éventuellement des données, exécute des instructions et renvoie éventuellement une valeur.
@@ -63,7 +67,7 @@ print(average([10, 20, 30]))
 
 ## Packages
 
-Un package regroupe plusieurs modules. NumPy, Pandas et FastAPI sont des packages externes installés avec `pip`.
+Un package regroupe plusieurs modules. NumPy, Pandas et FastAPI sont des packages externes, c'est-à-dire des boîtes à outils ajoutées au Python de base. `pip` est le programme qui télécharge et installe ces outils ; l'installation dans le bon projet est expliquée dans [Méthode de projet](26-methode-projet.md).
 
 ```python
 import numpy as np

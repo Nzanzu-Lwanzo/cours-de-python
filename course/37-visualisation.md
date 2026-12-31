@@ -1,5 +1,11 @@
 # Visualisation 1 : choisir et construire un graphique
 
+## Data visualization : transformer une table en image
+
+**Data visualization** (« visualisation des données ») transforme des nombres en dessins lisibles. Un graphique est comme un dessin qui aide les yeux à repérer une hausse, une baisse ou une différence plus vite qu'une longue liste.
+
+On choisit le type de graphique selon la question : une courbe pour suivre le temps, des barres pour comparer des catégories, un nuage de points pour regarder deux nombres ensemble.
+
 ## Pourquoi visualiser
 
 Une table permet une analyse précise, mais un graphique permet de voir rapidement une tendance, une anomalie ou une comparaison.

@@ -1,5 +1,9 @@
 # Syntaxe, indentation et commentaires
 
+## Syntax : les règles d'écriture
+
+La **syntax** (« syntaxe ») est la grammaire de Python, comme les règles de construction des phrases. Une faute de syntaxe empêche Python de comprendre les instructions.
+
 ## Syntax : syntaxe et code structure
 
 **Syntax** signifie « syntaxe ». La syntaxe est l'ensemble des règles définissant le texte acceptable par Python.

@@ -1,5 +1,9 @@
 # Machine Learning 2 : prétraitement, pipelines et validation croisée
 
+## Preprocessing and pipeline : préparer les ingrédients dans le bon ordre
+
+Le **preprocessing** (« prétraitement ») prépare les données avant de les donner au modèle, comme laver et couper les ingrédients avant de cuisiner. Un **pipeline** (« chaîne de traitement ») relie ces étapes dans le bon ordre pour refaire la même préparation à chaque fois.
+
 ## Transformer sans fuite
 
 Un modèle ne peut pas apprendre directement toutes les données brutes :

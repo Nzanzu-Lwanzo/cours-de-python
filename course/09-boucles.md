@@ -1,5 +1,9 @@
 # 5. Boucles et itérations
 
+## Loops : répéter sans recopier
+
+Une **loop** (« boucle ») répète des instructions. Imagine une liste de devoirs : au lieu d'écrire « vérifier ce devoir » dix fois, on donne la consigne une fois et le programme la répète pour chaque élément.
+
 ## Loops : ce que signifie boucle
 
 **Loops** signifie « boucles ». Une boucle est une structure qui répète une séquence d'instructions.

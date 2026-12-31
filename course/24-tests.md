@@ -1,5 +1,9 @@
 # Tests unitaires avec pytest
 
+## Test : vérifier une promesse
+
+Un **test** est une petite vérification automatique. Comme goûter une soupe pour savoir si elle est salée comme prévu, on donne une entrée à une fonction et on vérifie que sa réponse est correcte.
+
 ## Unit testing and assertions
 
 **Unit testing** signifie « test unitaire ». Un test vérifie automatiquement qu'une petite unité de code produit le résultat attendu.

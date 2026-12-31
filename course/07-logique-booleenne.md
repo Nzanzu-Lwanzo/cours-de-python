@@ -1,5 +1,9 @@
 # Opérateurs logiques et valeurs de vérité
 
+## Boolean : une réponse oui ou non
+
+**Boolean** (« booléen ») est le nom d'une valeur qui ne peut être que `True` (« vrai ») ou `False` (« faux »). C'est comme un interrupteur : il est dans un état ou dans l'autre, et le programme utilise cet état pour décider quoi faire.
+
 ## and
 
 `and` renvoie `True` seulement si toutes les conditions sont vraies.

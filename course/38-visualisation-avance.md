@@ -1,5 +1,9 @@
 # Visualisation 2 : sous-graphiques, styles et graphiques statistiques
 
+## Subplots and statistical plots : plusieurs fenêtres pour regarder les données
+
+Un **subplot** (« sous-graphique ») est un petit graphique placé à côté d'un autre dans la même figure, comme plusieurs dessins sur une même page. Un graphique statistique résume la forme d'un groupe de nombres pour que l'on voie sa répartition.
+
 ## Plusieurs graphiques
 
 ```python

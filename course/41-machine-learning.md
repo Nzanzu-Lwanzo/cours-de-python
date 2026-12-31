@@ -1,5 +1,11 @@
 # Machine Learning 1 : premier modèle complet
 
+## Machine learning : apprendre à partir d'exemples
+
+**Machine learning** (« apprentissage automatique ») consiste à montrer des exemples à un programme pour qu'il apprenne un motif. Comme apprendre à reconnaître un chat après avoir vu plusieurs photos annotées, le programme utilise des exemples connus pour faire une estimation sur un nouvel exemple.
+
+Le modèle ne pense pas comme une personne et ses réponses peuvent être fausses : il faut vérifier ses résultats avec des exemples qu'il n'a pas vus.
+
 ## Qu'est-ce qu'un modèle
 
 Un modèle apprend une relation entre des variables d'entrée, appelées features, et une variable de sortie, appelée cible ou target.

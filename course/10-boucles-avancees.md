@@ -1,5 +1,9 @@
 # Boucles avancées : break, continue, pass et else
 
+## Contrôler une répétition
+
+Dans une **loop** (« boucle »), `break` ressemble à « arrête la liste, j'ai trouvé », alors que `continue` signifie « ignore cet élément et regarde le suivant ». Les deux changent ce qui se passe pendant la répétition.
+
 ## Loop control statements
 
 **Loop control statements** signifie « instructions de contrôle de boucle ». Elles modifient le comportement normal d'une boucle.

@@ -1,18 +1,26 @@
 # NumPy 1 : comprendre les tableaux numériques
 
+## NumPy array : une rangée ou une grille de nombres
+
+Un **array** (« tableau ») NumPy est comme une rangée de casiers bien alignés, ou une grille de nombres. Chaque casier a une position et contient un nombre. Cela permet de faire le même calcul sur beaucoup de nombres d'un seul coup.
+
+Avant ce chapitre, il suffit de savoir utiliser une liste Python, expliquée dans [Chaînes et collections](11-chaines-collections.md). Les dimensions et les types du tableau sont détaillés dans [Types et formes](28-numpy-types.md).
+
 ## Pourquoi NumPy est essentiel
 
 Python pur stocke les nombres dans des objets individuels. Cette souplesse est pratique, mais un calcul sur beaucoup de données devient moins rapide et nécessite beaucoup de boucles.
 
-NumPy introduit le tableau `ndarray`. Un tableau NumPy contient des éléments homogènes : généralement tous les entiers ou tous les floats. Les valeurs sont placées dans des blocs mémoire proches les unes des autres. Les opérations peuvent être appliquées à tous les éléments sans écrire une boucle Python explicite.
+NumPy introduit le tableau `ndarray`. Un tableau NumPy contient généralement des éléments de la même sorte : par exemple, tous des nombres entiers ou tous des nombres décimaux. Il range les nombres de façon compacte, comme des objets semblables placés dans les mêmes rangées de boîtes, ce qui aide l'ordinateur à calculer rapidement.
 
-Pandas, scikit-learn, Matplotlib et de nombreux packages scientifiques utilisent NumPy en arrière-plan.
+Pandas (voir le [chapitre 32](32-pandas.md)), scikit-learn (voir le [chapitre 41](41-machine-learning.md)), Matplotlib (voir le [chapitre 37](37-visualisation.md)) et d'autres outils scientifiques utilisent NumPy pour leurs calculs.
 
 ## Installer et importer
 
 ```bash
 python -m pip install numpy
 ```
+
+Cette commande télécharge NumPy avec `pip`, l'outil d'installation de packages expliqué au [chapitre 26](26-methode-projet.md). Dans un projet, activer d'abord son environnement virtuel pour installer NumPy au bon endroit.
 
 Dans le code :
 

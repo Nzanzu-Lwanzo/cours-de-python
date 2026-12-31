@@ -1,5 +1,11 @@
 # Statistiques 1 : tendances, dispersion et relation
 
+## Statistics : décrire un groupe avec quelques nombres
+
+**Statistics** (« statistiques ») est une façon de résumer beaucoup d'observations. Par exemple, au lieu de lire toutes les notes d'une classe, on peut regarder leur moyenne, leur valeur centrale et l'écart entre elles.
+
+Les statistiques décrivent les données que l'on a ; elles ne disent pas toujours pourquoi ces données sont apparues.
+
 ## Population et échantillon
 
 Une population contient toutes les observations qui nous intéressent. Un échantillon contient une partie observée.

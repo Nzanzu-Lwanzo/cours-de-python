@@ -1,5 +1,9 @@
 # NumPy 3 : indexation, slicing, masques et copie
 
+## Index, slice et mask : trouver les bonnes cases
+
+Un **index** (« indice ») est le numéro d'une case. Un **slice** (« tranche ») choisit plusieurs cases voisines. Un **boolean mask** (« masque booléen ») est une liste de réponses vrai/faux qui indique quelles cases garder, comme un tamis qui laisse passer seulement les nombres assez grands.
+
 ## Indexation 1D
 
 ```python

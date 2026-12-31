@@ -1,5 +1,9 @@
 # FastAPI 4 : authentification, tests, déploiement et prédiction
 
+## Authentication and deployment : vérifier et mettre à disposition
+
+L'**authentication** (« authentification ») vérifie qui demande l'accès, comme montrer un badge à l'entrée. Le **deployment** (« déploiement ») consiste à installer l'application sur un ordinateur accessible afin que d'autres personnes ou programmes puissent l'utiliser.
+
 ## Token d'environnement
 
 ```python

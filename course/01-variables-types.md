@@ -1,8 +1,12 @@
 # 2. Variables, types et expressions
 
+## Variables : noms-étiquettes
+
+Une **variable** ressemble à une étiquette collée sur une boîte. L'étiquette est son nom, et le contenu est l'information que l'on veut retrouver. On pourra changer le contenu plus tard sans changer le nom.
+
 ## Variables : notion anglaise et traduction
 
-**Variables** signifie « variables ». Une variable est un nom associé à une valeur. Elle permet au programme de conserver une donnée, de la lire plus tard et de la modifier.
+**Variables** signifie « variables ». Une variable est un nom associé à une valeur. Elle permet au programme de conserver une donnée, de la lire plus tard et de la modifier. Une valeur est une information comme le nombre `12` ou le texte `"Awa"`.
 
 Prenons l'idée sous forme humaine :
 

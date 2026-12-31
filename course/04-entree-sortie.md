@@ -1,5 +1,9 @@
 # Saisie utilisateur et affichage formaté
 
+## Input et output : recevoir et montrer une information
+
+**Input** (« entrée ») est une information qui arrive au programme. **Output** (« sortie ») est une information que le programme montre ou renvoie. C'est comme poser une question et écouter la réponse.
+
 ## Input, output and formatted strings
 
 **Input** signifie « saisie ». Une donnée d'entrée vient de l'utilisateur, d'un fichier, d'une API ou d'un autre système.

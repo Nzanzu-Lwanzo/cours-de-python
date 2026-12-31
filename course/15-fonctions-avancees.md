@@ -1,5 +1,9 @@
 # Arguments avancés : nommé, *args, **kwargs et récursion
 
+## Arguments and recursion : donner les ingrédients
+
+Un **argument** (« argument ») est une information donnée à une fonction, comme la quantité d'un ingrédient dans une recette. La **recursion** (« récursion ») est une fonction qui se rappelle elle-même, comme des poupées russes ; elle doit toujours avoir une règle qui arrête l'ouverture.
+
 ## Arguments and recursion
 
 **Arguments** signifie « arguments ». Ce sont les valeurs envoyées à une fonction. **Parameters** signifie « paramètres » : les noms déclarés dans la fonction pour recevoir ces valeurs.

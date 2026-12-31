@@ -1,5 +1,11 @@
 # Pandas 1 : comprendre les Series et DataFrames
 
+## DataFrame : une feuille de calcul avec des noms
+
+Un **DataFrame** Pandas ressemble à une feuille de calcul : les informations sont rangées en lignes et en colonnes, avec un nom au-dessus de chaque colonne. Une **Series** est une seule colonne. On peut ainsi demander « montre les prix » ou « garde seulement les lignes de Dakar ».
+
+Pandas utilise des tableaux NumPy pour effectuer certains calculs ; les tableaux NumPy sont expliqués à partir du [chapitre 27](27-numpy.md).
+
 ## Pourquoi Pandas
 
 Pandas représente des données tabulaires : lignes, colonnes, noms de colonnes et types. Il construit les opérations courantes de nettoyage et d'analyse autour d'un tableau nommé `DataFrame`.
@@ -69,6 +75,8 @@ print(dataframe)
 Chaque clé devient une colonne. Chaque liste devient une colonne de données.
 
 ## Index
+
+Un **index** est une étiquette de ligne. Comme les numéros sur les pages d'un cahier, il aide à retrouver ou à aligner une ligne ; ce n'est pas nécessairement une colonne qui décrit la donnée.
 
 Par défaut, un DataFrame possède un index entier commençant à 0.
 

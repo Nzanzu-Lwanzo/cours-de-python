@@ -1,5 +1,9 @@
 # Expressions conditionnelles ternaires
 
+## Choisir une valeur simplement
+
+Une **conditional expression** (« expression conditionnelle ») choisit une valeur parmi deux. C'est une petite question à deux réponses, pratique quand les deux choix tiennent dans une ligne.
+
 ## Conditional expression
 
 **Conditional expression** signifie « expression conditionnelle ». Elle produit une valeur choisie selon une condition. Elle diffère de l'**if statement**, qui exécute un bloc ou un autre.

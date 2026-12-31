@@ -1,5 +1,9 @@
 # NumPy 2 : formes, types et création détaillée
 
+## Shape et dtype : taille de la grille et sorte de ses cases
+
+**Shape** (« forme ») indique combien de lignes et de colonnes il y a, comme lire les dimensions d'un cahier quadrillé. **Dtype** (« type des données ») indique quelle sorte de valeur chaque case contient, comme décider qu'une boîte ne reçoit que des entiers ou que des nombres décimaux.
+
 ## Comprendre la forme
 
 La forme décrit le nombre d'éléments sur chaque axe. Elle ne donne pas le type ni le nombre total d'éléments.

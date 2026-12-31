@@ -1,5 +1,9 @@
 # Statistiques 2 : probabilités, distributions et tests
 
+## Probability and hypothesis test : chance et vérification d'une idée
+
+Une **probability** (« probabilité ») mesure une chance, comme la chance de tirer une bille rouge d'un sac. Un **hypothesis test** (« test d'hypothèse ») compare une idée à des observations pour voir si les observations la rendent peu plausible ; il ne donne pas une certitude magique.
+
 ## Probabilité
 
 Une probabilité décrit la chance qu'un événement se produise. Elle est comprise entre 0 et 1.
