@@ -16,13 +16,11 @@ Pour bien suivre ce cours, utilisez un ordinateur qui fonctionne sur le système
 
 Trois outils suffisent pour démarrer :
 
-<!-- TODO : Link the 49 tutorial here -->
-1. **Python** : installez Python sur votre ordinateur. Vous pouvez lire le tutoriel 49 ou regarder une vidéo sur Youtube pour apprendre à le faire.
+1. **Python** : installez Python sur votre ordinateur. Suivez le [guide d'installation de Python sous Windows](49-installer-python-sur-windows.md) pour les étapes détaillées.
 2. **Un terminal** : c'est une interface qui vous permet de communiquer avec votre système et lui donner des instructions comme : lancer Python, exécuter un programme, créer un dossier, etc.
 
     Chaque ordinateur a un terminal intégré, pas besoin de l'installer. Sur Windows, cherchez **Powershell** ou **CMD**.
-<!-- TODO : Link the 50 tutorial here -->
-1. **Un éditeur de code** : c'est un logiciel (une application) qui vous facilite l'écriture et la lecture de votre code. Nous utiliserons **VS Code** parce qu'il est utilisé par tous les grands programmeurs du monde. Il faut vous habituer à l'utiliser dès le début. Pour apprendre à installer VS Code, lisez le tutoriel 50.
+3. **Un éditeur de code** : c'est un logiciel (une application) qui vous facilite l'écriture et la lecture de votre code. Nous utiliserons **VS Code** parce qu'il est utilisé par tous les grands programmeurs du monde. Il faut vous habituer à l'utiliser dès le début. Suivez le [guide d'installation et de préparation de VS Code sous Windows](50-installer-vs-code-sur-windows.md).
 
 Ces outils ont des rôles différents : **VS Code** sert à écrire le programme (ensemble logique et structuré de votre code informatique), le **terminal** sert à lancer des commandes et **Python** exécute le programme.
 
