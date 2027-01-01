@@ -1,6 +1,6 @@
 site_name: Python pour la Data Science et l'IA
 site_description: Cours Python débutant pour la Data Science, l'IA et FastAPI
-site_url: https://nzanzu-lwanzo.github.io/cours-de-python/
+site_url: https://pydoc.olwanzo.org/
 repo_url: https://github.com/Nzanzu-Lwanzo/cours-de-python
 repo_name: cours-de-python
 docs_dir: course
@@ -58,6 +58,8 @@ nav:
   - Accueil: index.md
   - 1. Démarrage:
       - 00 - Installer Python: 00-demarrer.md
+      - 49 - Installer Python sous Windows: 49-installer-python-sur-windows.md
+      - 50 - Installer VS Code sous Windows: 50-installer-vs-code-sur-windows.md
       - 01 - Variables: 01-variables-types.md
       - 02 - Types intégrés: 02-types-valeurs.md
       - 03 - Syntaxe: 03-syntaxe-commentaires.md
